@@ -1,6 +1,6 @@
 {
   "id": "private-265db65a57cf",
-  "scannedAt": "2026-11-01T09:55:06.534Z",
+  "scannedAt": "2026-11-16T09:18:31.638Z",
   "metadata": {
     "name": "Private Project 103",
     "fullName": null,
@@ -8,13 +8,13 @@
     "url": null,
     "homepage": null,
     "topics": [],
-    "lastUpdated": "2026-07-18T15:55:52Z",
+    "lastUpdated": "2026-11-11T07:38:09Z",
     "createdAt": null,
     "stars": 0,
     "language": "HTML",
     "isPrivate": true,
     "isFork": false,
-    "isArchived": false,
+    "isArchived": true,
     "isAnonymized": true,
     "sourceRef": "private:265db65a57cf1189"
   },

@@ -1,6 +1,6 @@
 {
   "id": "private-e8bd5c7fd7c5",
-  "scannedAt": "2026-11-01T09:55:22.323Z",
+  "scannedAt": "2026-11-16T09:18:31.057Z",
   "metadata": {
     "name": "Private Project 1",
     "fullName": null,
@@ -8,13 +8,13 @@
     "url": null,
     "homepage": null,
     "topics": [],
-    "lastUpdated": "2026-03-02T07:08:21Z",
+    "lastUpdated": "2026-11-11T07:38:10Z",
     "createdAt": null,
     "stars": 0,
     "language": "TypeScript",
     "isPrivate": true,
     "isFork": false,
-    "isArchived": false,
+    "isArchived": true,
     "isAnonymized": true,
     "sourceRef": "private:e8bd5c7fd7c577f5"
   },

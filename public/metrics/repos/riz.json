@@ -1,0 +1,453 @@
+{
+  "id": "riz",
+  "scannedAt": "2026-11-16T09:18:30.249Z",
+  "metadata": {
+    "name": "Riz",
+    "fullName": "jamesEmerson112/Riz",
+    "description": "Hermes Plugin for robotics",
+    "url": "https://github.com/jamesEmerson112/Riz",
+    "homepage": null,
+    "topics": [],
+    "lastUpdated": "2026-11-12T02:22:03Z",
+    "createdAt": "2026-11-10T18:26:23Z",
+    "stars": 0,
+    "language": "Python",
+    "isPrivate": false,
+    "isFork": false,
+    "isArchived": false,
+    "isAnonymized": false,
+    "sourceRef": "public:jamesemerson112/riz"
+  },
+  "sccRaw": [
+    {
+      "Name": "JSONL",
+      "Bytes": 120170583,
+      "CodeBytes": 0,
+      "Lines": 726395,
+      "Code": 726395,
+      "Comment": 0,
+      "Blank": 0,
+      "Complexity": 0,
+      "Count": 1370,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Plain Text",
+      "Bytes": 1099369,
+      "CodeBytes": 0,
+      "Lines": 37683,
+      "Code": 37594,
+      "Comment": 0,
+      "Blank": 89,
+      "Complexity": 0,
+      "Count": 60,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Python",
+      "Bytes": 258921,
+      "CodeBytes": 0,
+      "Lines": 5281,
+      "Code": 4202,
+      "Comment": 437,
+      "Blank": 642,
+      "Complexity": 1431,
+      "Count": 32,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "JSON",
+      "Bytes": 136472,
+      "CodeBytes": 0,
+      "Lines": 7303,
+      "Code": 7303,
+      "Comment": 0,
+      "Blank": 0,
+      "Complexity": 0,
+      "Count": 15,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Markdown",
+      "Bytes": 57400,
+      "CodeBytes": 0,
+      "Lines": 877,
+      "Code": 746,
+      "Comment": 0,
+      "Blank": 131,
+      "Complexity": 0,
+      "Count": 6,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "HTML",
+      "Bytes": 22228,
+      "CodeBytes": 0,
+      "Lines": 328,
+      "Code": 266,
+      "Comment": 30,
+      "Blank": 32,
+      "Complexity": 0,
+      "Count": 3,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "CSV",
+      "Bytes": 197601,
+      "CodeBytes": 0,
+      "Lines": 118,
+      "Code": 118,
+      "Comment": 0,
+      "Blank": 0,
+      "Complexity": 0,
+      "Count": 2,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "SVG",
+      "Bytes": 11667,
+      "CodeBytes": 0,
+      "Lines": 141,
+      "Code": 141,
+      "Comment": 0,
+      "Blank": 0,
+      "Complexity": 2,
+      "Count": 2,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "YAML",
+      "Bytes": 2552,
+      "CodeBytes": 0,
+      "Lines": 81,
+      "Code": 77,
+      "Comment": 0,
+      "Blank": 4,
+      "Complexity": 0,
+      "Count": 2,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "License",
+      "Bytes": 1072,
+      "CodeBytes": 0,
+      "Lines": 21,
+      "Code": 17,
+      "Comment": 0,
+      "Blank": 4,
+      "Complexity": 0,
+      "Count": 1,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Patch",
+      "Bytes": 11469,
+      "CodeBytes": 0,
+      "Lines": 186,
+      "Code": 169,
+      "Comment": 0,
+      "Blank": 17,
+      "Complexity": 0,
+      "Count": 1,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "TOML",
+      "Bytes": 706,
+      "CodeBytes": 0,
+      "Lines": 26,
+      "Code": 21,
+      "Comment": 0,
+      "Blank": 5,
+      "Complexity": 0,
+      "Count": 1,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    }
+  ],
+  "computed": {
+    "summary": {
+      "totalLines": 778440,
+      "totalCode": 777049,
+      "totalComments": 467,
+      "totalBlanks": 924,
+      "totalBytes": 121970040,
+      "totalFiles": 1495,
+      "totalLanguages": 12,
+      "totalComplexity": 1433,
+      "primaryLanguage": "JSONL",
+      "primaryLanguagePercent": 93.5
+    },
+    "languages": [
+      {
+        "name": "JSONL",
+        "lines": 726395,
+        "code": 726395,
+        "comments": 0,
+        "blanks": 0,
+        "bytes": 120170583,
+        "files": 1370,
+        "complexity": 0,
+        "percentOfLines": 93.3,
+        "percentOfCode": 93.5,
+        "percentOfBytes": 98.5
+      },
+      {
+        "name": "Plain Text",
+        "lines": 37683,
+        "code": 37594,
+        "comments": 0,
+        "blanks": 89,
+        "bytes": 1099369,
+        "files": 60,
+        "complexity": 0,
+        "percentOfLines": 4.8,
+        "percentOfCode": 4.8,
+        "percentOfBytes": 0.9
+      },
+      {
+        "name": "JSON",
+        "lines": 7303,
+        "code": 7303,
+        "comments": 0,
+        "blanks": 0,
+        "bytes": 136472,
+        "files": 15,
+        "complexity": 0,
+        "percentOfLines": 0.9,
+        "percentOfCode": 0.9,
+        "percentOfBytes": 0.1
+      },
+      {
+        "name": "Python",
+        "lines": 5281,
+        "code": 4202,
+        "comments": 437,
+        "blanks": 642,
+        "bytes": 258921,
+        "files": 32,
+        "complexity": 1431,
+        "percentOfLines": 0.7,
+        "percentOfCode": 0.5,
+        "percentOfBytes": 0.2
+      },
+      {
+        "name": "Markdown",
+        "lines": 877,
+        "code": 746,
+        "comments": 0,
+        "blanks": 131,
+        "bytes": 57400,
+        "files": 6,
+        "complexity": 0,
+        "percentOfLines": 0.1,
+        "percentOfCode": 0.1,
+        "percentOfBytes": 0
+      },
+      {
+        "name": "HTML",
+        "lines": 328,
+        "code": 266,
+        "comments": 30,
+        "blanks": 32,
+        "bytes": 22228,
+        "files": 3,
+        "complexity": 0,
+        "percentOfLines": 0,
+        "percentOfCode": 0,
+        "percentOfBytes": 0
+      },
+      {
+        "name": "Patch",
+        "lines": 186,
+        "code": 169,
+        "comments": 0,
+        "blanks": 17,
+        "bytes": 11469,
+        "files": 1,
+        "complexity": 0,
+        "percentOfLines": 0,
+        "percentOfCode": 0,
+        "percentOfBytes": 0
+      },
+      {
+        "name": "SVG",
+        "lines": 141,
+        "code": 141,
+        "comments": 0,
+        "blanks": 0,
+        "bytes": 11667,
+        "files": 2,
+        "complexity": 2,
+        "percentOfLines": 0,
+        "percentOfCode": 0,
+        "percentOfBytes": 0
+      },
+      {
+        "name": "CSV",
+        "lines": 118,
+        "code": 118,
+        "comments": 0,
+        "blanks": 0,
+        "bytes": 197601,
+        "files": 2,
+        "complexity": 0,
+        "percentOfLines": 0,
+        "percentOfCode": 0,
+        "percentOfBytes": 0.2
+      },
+      {
+        "name": "YAML",
+        "lines": 81,
+        "code": 77,
+        "comments": 0,
+        "blanks": 4,
+        "bytes": 2552,
+        "files": 2,
+        "complexity": 0,
+        "percentOfLines": 0,
+        "percentOfCode": 0,
+        "percentOfBytes": 0
+      },
+      {
+        "name": "TOML",
+        "lines": 26,
+        "code": 21,
+        "comments": 0,
+        "blanks": 5,
+        "bytes": 706,
+        "files": 1,
+        "complexity": 0,
+        "percentOfLines": 0,
+        "percentOfCode": 0,
+        "percentOfBytes": 0
+      },
+      {
+        "name": "License",
+        "lines": 21,
+        "code": 17,
+        "comments": 0,
+        "blanks": 4,
+        "bytes": 1072,
+        "files": 1,
+        "complexity": 0,
+        "percentOfLines": 0,
+        "percentOfCode": 0,
+        "percentOfBytes": 0
+      }
+    ],
+    "projectTags": [
+      {
+        "label": "AI/ML",
+        "confidence": 0.6
+      },
+      {
+        "label": "Data",
+        "confidence": 0.4
+      }
+    ],
+    "cocomo": {
+      "traditional": {
+        "kloc": 777.049,
+        "effort": 2601.25,
+        "time": 49.63,
+        "people": 52.42,
+        "cost": 12201162,
+        "avgWage": 56286,
+        "model": "organic",
+        "description": "Traditional COCOMO estimate"
+      },
+      "aiAssisted": {
+        "effectiveMultiplier": 0.255,
+        "effort": 663.32,
+        "time": 29.53,
+        "people": 22.47,
+        "cost": 3111296,
+        "description": "With AI assistance (~3.9x faster)",
+        "taskBreakdown": {
+          "boilerplate": "20x faster (10% of work)",
+          "implementation": "10x faster (40% of work)",
+          "testing": "3.3x faster (15% of work)",
+          "debugging": "2x faster (15% of work)",
+          "architecture": "1.4x faster (10% of work)",
+          "documentation": "5x faster (10% of work)"
+        }
+      },
+      "comparison": {
+        "effortReduction": "75%",
+        "timeReduction": "41%",
+        "costReduction": "74%",
+        "speedup": "3.9x"
+      },
+      "singleDeveloper": {
+        "traditional": {
+          "fullTime": {
+            "months": 2601.25,
+            "weeks": 11263.4,
+            "days": 56447,
+            "cost": 12201162,
+            "description": "Traditional full-time solo development"
+          },
+          "partTime": {
+            "months": 49.63,
+            "hoursPerWeek": 2096.7,
+            "totalHours": 450016,
+            "cost": 12201162,
+            "description": "Traditional part-time to match COCOMO schedule"
+          }
+        },
+        "aiAssisted": {
+          "fullTime": {
+            "months": 663.32,
+            "weeks": 2872.2,
+            "days": 14394,
+            "cost": 3111296,
+            "description": "AI-assisted full-time solo development"
+          },
+          "partTime": {
+            "months": 29.53,
+            "hoursPerWeek": 898.6,
+            "totalHours": 114754,
+            "cost": 3111296,
+            "description": "AI-assisted part-time development"
+          }
+        }
+      }
+    }
+  }
+}
