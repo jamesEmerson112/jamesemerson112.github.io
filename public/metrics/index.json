@@ -1,75 +1,292 @@
 {
   "version": "1.1.0",
-  "generatedAt": "2026-11-16T09:18:39.036Z",
+  "generatedAt": "2026-11-23T10:31:28.749Z",
   "lastFullScan": "2026-11-01T09:56:25.991Z",
-  "lastIncrementalScan": "2026-11-16T09:18:39.036Z",
-  "reposScannedThisRun": 10,
-  "reposReusedThisRun": 237,
-  "totalPublicRepos": 131,
-  "totalPrivateRepos": 116,
-  "totalRepos": 247,
+  "lastIncrementalScan": "2026-11-23T10:31:28.749Z",
+  "reposScannedThisRun": 2,
+  "reposReusedThisRun": 247,
+  "totalPublicRepos": 132,
+  "totalPrivateRepos": 117,
+  "totalRepos": 249,
   "portfolioTotals": {
-    "totalLines": 6374385,
-    "totalCode": 5677162,
-    "totalComments": 296554,
-    "totalBlanks": 400669,
-    "totalFiles": 22636,
-    "totalBytes": 558325240,
-    "totalComplexity": 255678,
+    "totalLines": 8615442,
+    "totalCode": 7503424,
+    "totalComments": 517867,
+    "totalBlanks": 594151,
+    "totalFiles": 26070,
+    "totalBytes": 664743259,
+    "totalComplexity": 382022,
     "estimatedValue": {
-      "standardCost": 83512013,
-      "totalEffort": 17804.47,
-      "avgTime": 72.08,
+      "standardCost": 112796305,
+      "totalEffort": 24047.79,
+      "avgTime": 96.58,
       "avgPeople": 0
     },
     "soloDeveloper": {
-      "fullTimeMonths": 17804.47,
-      "fullTimeYears": 1484,
-      "fullTimeWeeks": 77093,
+      "fullTimeMonths": 24047.79,
+      "fullTimeYears": 2004,
+      "fullTimeWeeks": 104127,
       "description": "Total time if developed alone, full-time"
     },
     "languages": {
+      "JavaScript": {
+        "repos": 113,
+        "totalLines": 1124674,
+        "totalCode": 997617,
+        "percentOfTotal": 13.1,
+        "averagePerRepo": 9953
+      },
+      "C": {
+        "repos": 15,
+        "totalLines": 521247,
+        "totalCode": 345974,
+        "percentOfTotal": 6.1,
+        "averagePerRepo": 34750
+      },
+      "MSBuild": {
+        "repos": 1,
+        "totalLines": 116187,
+        "totalCode": 116006,
+        "percentOfTotal": 1.3,
+        "averagePerRepo": 116187
+      },
+      "Shell": {
+        "repos": 32,
+        "totalLines": 130860,
+        "totalCode": 95845,
+        "percentOfTotal": 1.5,
+        "averagePerRepo": 4089
+      },
+      "C Header": {
+        "repos": 11,
+        "totalLines": 633343,
+        "totalCode": 492716,
+        "percentOfTotal": 7.4,
+        "averagePerRepo": 57577
+      },
+      "HTML": {
+        "repos": 110,
+        "totalLines": 179668,
+        "totalCode": 159747,
+        "percentOfTotal": 2.1,
+        "averagePerRepo": 1633
+      },
+      "Java": {
+        "repos": 2,
+        "totalLines": 66411,
+        "totalCode": 47411,
+        "percentOfTotal": 0.8,
+        "averagePerRepo": 33206
+      },
+      "CSV": {
+        "repos": 19,
+        "totalLines": 166619,
+        "totalCode": 162113,
+        "percentOfTotal": 1.9,
+        "averagePerRepo": 8769
+      },
+      "C++ Header": {
+        "repos": 10,
+        "totalLines": 68036,
+        "totalCode": 48499,
+        "percentOfTotal": 0.8,
+        "averagePerRepo": 6804
+      },
+      "XML": {
+        "repos": 6,
+        "totalLines": 38335,
+        "totalCode": 33702,
+        "percentOfTotal": 0.4,
+        "averagePerRepo": 6389
+      },
+      "C++": {
+        "repos": 17,
+        "totalLines": 59607,
+        "totalCode": 41595,
+        "percentOfTotal": 0.7,
+        "averagePerRepo": 3506
+      },
+      "Python": {
+        "repos": 98,
+        "totalLines": 615058,
+        "totalCode": 442899,
+        "percentOfTotal": 7.1,
+        "averagePerRepo": 6276
+      },
+      "m4": {
+        "repos": 1,
+        "totalLines": 27090,
+        "totalCode": 19470,
+        "percentOfTotal": 0.3,
+        "averagePerRepo": 27090
+      },
+      "Objective C": {
+        "repos": 3,
+        "totalLines": 18517,
+        "totalCode": 10349,
+        "percentOfTotal": 0.2,
+        "averagePerRepo": 6172
+      },
+      "D": {
+        "repos": 1,
+        "totalLines": 7962,
+        "totalCode": 7962,
+        "percentOfTotal": 0.1,
+        "averagePerRepo": 7962
+      },
+      "Plain Text": {
+        "repos": 101,
+        "totalLines": 1265638,
+        "totalCode": 1205030,
+        "percentOfTotal": 14.7,
+        "averagePerRepo": 12531
+      },
+      "Makefile": {
+        "repos": 20,
+        "totalLines": 21939,
+        "totalCode": 7534,
+        "percentOfTotal": 0.3,
+        "averagePerRepo": 1097
+      },
+      "Properties File": {
+        "repos": 3,
+        "totalLines": 2098,
+        "totalCode": 1787,
+        "percentOfTotal": 0,
+        "averagePerRepo": 699
+      },
+      "CMake": {
+        "repos": 2,
+        "totalLines": 2311,
+        "totalCode": 1473,
+        "percentOfTotal": 0,
+        "averagePerRepo": 1156
+      },
+      "Autoconf": {
+        "repos": 4,
+        "totalLines": 2821,
+        "totalCode": 1402,
+        "percentOfTotal": 0,
+        "averagePerRepo": 705
+      },
+      "Perl": {
+        "repos": 2,
+        "totalLines": 1999,
+        "totalCode": 1411,
+        "percentOfTotal": 0,
+        "averagePerRepo": 1000
+      },
+      "SVG": {
+        "repos": 51,
+        "totalLines": 4780,
+        "totalCode": 4711,
+        "percentOfTotal": 0.1,
+        "averagePerRepo": 94
+      },
+      "AWK": {
+        "repos": 1,
+        "totalLines": 543,
+        "totalCode": 426,
+        "percentOfTotal": 0,
+        "averagePerRepo": 543
+      },
+      "Batch": {
+        "repos": 8,
+        "totalLines": 1005,
+        "totalCode": 779,
+        "percentOfTotal": 0,
+        "averagePerRepo": 126
+      },
+      "Markdown": {
+        "repos": 233,
+        "totalLines": 437072,
+        "totalCode": 331261,
+        "percentOfTotal": 5.1,
+        "averagePerRepo": 1876
+      },
+      "Rich Text Format": {
+        "repos": 1,
+        "totalLines": 209,
+        "totalCode": 204,
+        "percentOfTotal": 0,
+        "averagePerRepo": 209
+      },
+      "BASH": {
+        "repos": 1,
+        "totalLines": 152,
+        "totalCode": 106,
+        "percentOfTotal": 0,
+        "averagePerRepo": 152
+      },
+      "License": {
+        "repos": 112,
+        "totalLines": 17519,
+        "totalCode": 14204,
+        "percentOfTotal": 0.2,
+        "averagePerRepo": 156
+      },
+      "YAML": {
+        "repos": 47,
+        "totalLines": 10860,
+        "totalCode": 9680,
+        "percentOfTotal": 0.1,
+        "averagePerRepo": 231
+      },
+      "nuspec": {
+        "repos": 1,
+        "totalLines": 21,
+        "totalCode": 21,
+        "percentOfTotal": 0,
+        "averagePerRepo": 21
+      },
+      "JavaServer Pages": {
+        "repos": 1,
+        "totalLines": 17,
+        "totalCode": 16,
+        "percentOfTotal": 0,
+        "averagePerRepo": 17
+      },
+      "sed": {
+        "repos": 1,
+        "totalLines": 15,
+        "totalCode": 9,
+        "percentOfTotal": 0,
+        "averagePerRepo": 15
+      },
+      "JSON": {
+        "repos": 138,
+        "totalLines": 1580370,
+        "totalCode": 1580241,
+        "percentOfTotal": 18.3,
+        "averagePerRepo": 11452
+      },
+      "TypeScript": {
+        "repos": 50,
+        "totalLines": 246639,
+        "totalCode": 200935,
+        "percentOfTotal": 2.9,
+        "averagePerRepo": 4933
+      },
+      "CSS": {
+        "repos": 106,
+        "totalLines": 48599,
+        "totalCode": 41195,
+        "percentOfTotal": 0.6,
+        "averagePerRepo": 458
+      },
+      "TypeScript Typings": {
+        "repos": 24,
+        "totalLines": 52336,
+        "totalCode": 18316,
+        "percentOfTotal": 0.6,
+        "averagePerRepo": 2181
+      },
       "JSONL": {
         "repos": 6,
         "totalLines": 749311,
         "totalCode": 749310,
-        "percentOfTotal": 11.8,
+        "percentOfTotal": 8.7,
         "averagePerRepo": 124885
-      },
-      "Plain Text": {
-        "repos": 99,
-        "totalLines": 1256587,
-        "totalCode": 1197708,
-        "percentOfTotal": 19.7,
-        "averagePerRepo": 12693
-      },
-      "JSON": {
-        "repos": 137,
-        "totalLines": 1309864,
-        "totalCode": 1309750,
-        "percentOfTotal": 20.5,
-        "averagePerRepo": 9561
-      },
-      "Python": {
-        "repos": 96,
-        "totalLines": 589110,
-        "totalCode": 422071,
-        "percentOfTotal": 9.2,
-        "averagePerRepo": 6137
-      },
-      "Markdown": {
-        "repos": 231,
-        "totalLines": 424120,
-        "totalCode": 322193,
-        "percentOfTotal": 6.7,
-        "averagePerRepo": 1836
-      },
-      "HTML": {
-        "repos": 108,
-        "totalLines": 108854,
-        "totalCode": 98785,
-        "percentOfTotal": 1.7,
-        "averagePerRepo": 1008
       },
       "Patch": {
         "repos": 2,
@@ -78,27 +295,6 @@
         "percentOfTotal": 0,
         "averagePerRepo": 234
       },
-      "SVG": {
-        "repos": 50,
-        "totalLines": 4105,
-        "totalCode": 4040,
-        "percentOfTotal": 0.1,
-        "averagePerRepo": 82
-      },
-      "CSV": {
-        "repos": 18,
-        "totalLines": 120844,
-        "totalCode": 116338,
-        "percentOfTotal": 1.9,
-        "averagePerRepo": 6714
-      },
-      "YAML": {
-        "repos": 46,
-        "totalLines": 10819,
-        "totalCode": 9650,
-        "percentOfTotal": 0.2,
-        "averagePerRepo": 235
-      },
       "TOML": {
         "repos": 34,
         "totalLines": 3014,
@@ -106,25 +302,11 @@
         "percentOfTotal": 0,
         "averagePerRepo": 89
       },
-      "License": {
-        "repos": 111,
-        "totalLines": 17454,
-        "totalCode": 14153,
-        "percentOfTotal": 0.3,
-        "averagePerRepo": 157
-      },
-      "TypeScript": {
-        "repos": 49,
-        "totalLines": 236497,
-        "totalCode": 195035,
-        "percentOfTotal": 3.7,
-        "averagePerRepo": 4826
-      },
       "Rust": {
         "repos": 18,
         "totalLines": 210206,
         "totalCode": 156538,
-        "percentOfTotal": 3.3,
+        "percentOfTotal": 2.4,
         "averagePerRepo": 11678
       },
       "SQL": {
@@ -134,68 +316,12 @@
         "percentOfTotal": 0.1,
         "averagePerRepo": 446
       },
-      "CSS": {
-        "repos": 105,
-        "totalLines": 48250,
-        "totalCode": 40850,
-        "percentOfTotal": 0.8,
-        "averagePerRepo": 460
-      },
-      "JavaScript": {
-        "repos": 111,
-        "totalLines": 448690,
-        "totalCode": 335683,
-        "percentOfTotal": 7,
-        "averagePerRepo": 4042
-      },
-      "TypeScript Typings": {
-        "repos": 23,
-        "totalLines": 52330,
-        "totalCode": 18316,
-        "percentOfTotal": 0.8,
-        "averagePerRepo": 2275
-      },
-      "Shell": {
-        "repos": 31,
-        "totalLines": 12431,
-        "totalCode": 8945,
-        "percentOfTotal": 0.2,
-        "averagePerRepo": 401
-      },
       "Svelte": {
         "repos": 7,
         "totalLines": 25331,
         "totalCode": 22883,
-        "percentOfTotal": 0.4,
+        "percentOfTotal": 0.3,
         "averagePerRepo": 3619
-      },
-      "XML": {
-        "repos": 5,
-        "totalLines": 624,
-        "totalCode": 539,
-        "percentOfTotal": 0,
-        "averagePerRepo": 125
-      },
-      "C": {
-        "repos": 14,
-        "totalLines": 107789,
-        "totalCode": 81360,
-        "percentOfTotal": 1.7,
-        "averagePerRepo": 7699
-      },
-      "C Header": {
-        "repos": 10,
-        "totalLines": 436588,
-        "totalCode": 412136,
-        "percentOfTotal": 6.8,
-        "averagePerRepo": 43659
-      },
-      "Makefile": {
-        "repos": 19,
-        "totalLines": 2487,
-        "totalCode": 1638,
-        "percentOfTotal": 0,
-        "averagePerRepo": 131
       },
       "Dockerfile": {
         "repos": 13,
@@ -229,7 +355,7 @@
         "repos": 4,
         "totalLines": 12825,
         "totalCode": 9752,
-        "percentOfTotal": 0.2,
+        "percentOfTotal": 0.1,
         "averagePerRepo": 3206
       },
       "Powershell": {
@@ -264,15 +390,8 @@
         "repos": 1,
         "totalLines": 19086,
         "totalCode": 17657,
-        "percentOfTotal": 0.3,
+        "percentOfTotal": 0.2,
         "averagePerRepo": 19086
-      },
-      "Autoconf": {
-        "repos": 3,
-        "totalLines": 64,
-        "totalCode": 49,
-        "percentOfTotal": 0,
-        "averagePerRepo": 21
       },
       "Godot Scene": {
         "repos": 1,
@@ -292,28 +411,14 @@
         "repos": 3,
         "totalLines": 20853,
         "totalCode": 14252,
-        "percentOfTotal": 0.3,
-        "averagePerRepo": 6951
-      },
-      "C++ Header": {
-        "repos": 9,
-        "totalLines": 13448,
-        "totalCode": 8753,
         "percentOfTotal": 0.2,
-        "averagePerRepo": 1494
-      },
-      "C++": {
-        "repos": 16,
-        "totalLines": 27066,
-        "totalCode": 17393,
-        "percentOfTotal": 0.4,
-        "averagePerRepo": 1692
+        "averagePerRepo": 6951
       },
       "Jupyter": {
         "repos": 9,
         "totalLines": 42092,
         "totalCode": 42092,
-        "percentOfTotal": 0.7,
+        "percentOfTotal": 0.5,
         "averagePerRepo": 4677
       },
       "CloudFormation (YAML)": {
@@ -330,13 +435,6 @@
         "percentOfTotal": 0,
         "averagePerRepo": 1164
       },
-      "Batch": {
-        "repos": 7,
-        "totalLines": 565,
-        "totalCode": 469,
-        "percentOfTotal": 0,
-        "averagePerRepo": 81
-      },
       "R": {
         "repos": 1,
         "totalLines": 73,
@@ -348,7 +446,7 @@
         "repos": 14,
         "totalLines": 18349,
         "totalCode": 16042,
-        "percentOfTotal": 0.3,
+        "percentOfTotal": 0.2,
         "averagePerRepo": 1311
       },
       "JSONC": {
@@ -362,15 +460,8 @@
         "repos": 2,
         "totalLines": 21144,
         "totalCode": 15168,
-        "percentOfTotal": 0.3,
+        "percentOfTotal": 0.2,
         "averagePerRepo": 10572
-      },
-      "Java": {
-        "repos": 1,
-        "totalLines": 412,
-        "totalCode": 292,
-        "percentOfTotal": 0,
-        "averagePerRepo": 412
       },
       "Gradle": {
         "repos": 2,
@@ -386,13 +477,6 @@
         "percentOfTotal": 0,
         "averagePerRepo": 133
       },
-      "Objective C": {
-        "repos": 2,
-        "totalLines": 85,
-        "totalCode": 67,
-        "percentOfTotal": 0,
-        "averagePerRepo": 43
-      },
       "Bazel": {
         "repos": 1,
         "totalLines": 19,
@@ -400,26 +484,12 @@
         "percentOfTotal": 0,
         "averagePerRepo": 19
       },
-      "Properties File": {
-        "repos": 2,
-        "totalLines": 55,
-        "totalCode": 20,
-        "percentOfTotal": 0,
-        "averagePerRepo": 28
-      },
       "Prolog": {
         "repos": 1,
         "totalLines": 10,
         "totalCode": 9,
         "percentOfTotal": 0,
         "averagePerRepo": 10
-      },
-      "CMake": {
-        "repos": 1,
-        "totalLines": 7,
-        "totalCode": 3,
-        "percentOfTotal": 0,
-        "averagePerRepo": 7
       },
       "Gemfile": {
         "repos": 3,
@@ -532,17 +602,611 @@
         "totalCode": 2,
         "percentOfTotal": 0,
         "averagePerRepo": 2
-      },
-      "Perl": {
-        "repos": 1,
-        "totalLines": 355,
-        "totalCode": 148,
-        "percentOfTotal": 0,
-        "averagePerRepo": 355
       }
     }
   },
   "repos": [
+    {
+      "id": "ios-audio-demo-for-quorum-language",
+      "sourceRef": "public:jamesemerson112/ios-audio-demo-for-quorum-language",
+      "name": "iOS-audio-demo-for-Quorum-language",
+      "url": "https://github.com/jamesEmerson112/iOS-audio-demo-for-Quorum-language",
+      "description": "Spring 2021 UNLV undergraduate research on playing Quorum AudioSamples on iOS, by An Vo (James Emerson) with Tony Amin.",
+      "lastUpdated": "2026-11-21T10:01:23Z",
+      "primaryLanguage": "JavaScript",
+      "isPrivate": false,
+      "isAnonymized": false,
+      "projectTags": [
+        {
+          "label": "Web",
+          "confidence": 0.62
+        },
+        {
+          "label": "Backend",
+          "confidence": 0.38
+        }
+      ],
+      "languages": [
+        {
+          "name": "JavaScript",
+          "lines": 675016,
+          "code": 661279,
+          "comments": 4308,
+          "blanks": 9429,
+          "bytes": 34740969,
+          "files": 76,
+          "complexity": 42323,
+          "percentOfLines": 34.9,
+          "percentOfCode": 43.2,
+          "percentOfBytes": 40.2
+        },
+        {
+          "name": "C",
+          "lines": 413458,
+          "code": 264614,
+          "comments": 61272,
+          "blanks": 87572,
+          "bytes": 12673617,
+          "files": 647,
+          "complexity": 44260,
+          "percentOfLines": 21.4,
+          "percentOfCode": 17.3,
+          "percentOfBytes": 14.7
+        },
+        {
+          "name": "MSBuild",
+          "lines": 116187,
+          "code": 116006,
+          "comments": 144,
+          "blanks": 37,
+          "bytes": 4433822,
+          "files": 49,
+          "complexity": 3378,
+          "percentOfLines": 6,
+          "percentOfCode": 7.6,
+          "percentOfBytes": 5.1
+        },
+        {
+          "name": "Shell",
+          "lines": 118429,
+          "code": 86900,
+          "comments": 17155,
+          "blanks": 14374,
+          "bytes": 3499054,
+          "files": 32,
+          "complexity": 11220,
+          "percentOfLines": 6.1,
+          "percentOfCode": 5.7,
+          "percentOfBytes": 4.1
+        },
+        {
+          "name": "C Header",
+          "lines": 196755,
+          "code": 80580,
+          "comments": 86441,
+          "blanks": 29734,
+          "bytes": 9096324,
+          "files": 806,
+          "complexity": 5450,
+          "percentOfLines": 10.2,
+          "percentOfCode": 5.3,
+          "percentOfBytes": 10.5
+        },
+        {
+          "name": "HTML",
+          "lines": 61432,
+          "code": 52088,
+          "comments": 5,
+          "blanks": 9339,
+          "bytes": 3223540,
+          "files": 151,
+          "complexity": 0,
+          "percentOfLines": 3.2,
+          "percentOfCode": 3.4,
+          "percentOfBytes": 3.7
+        },
+        {
+          "name": "Java",
+          "lines": 65999,
+          "code": 47119,
+          "comments": 10733,
+          "blanks": 8147,
+          "bytes": 2215158,
+          "files": 269,
+          "complexity": 7360,
+          "percentOfLines": 3.4,
+          "percentOfCode": 3.1,
+          "percentOfBytes": 2.6
+        },
+        {
+          "name": "CSV",
+          "lines": 45775,
+          "code": 45775,
+          "comments": 0,
+          "blanks": 0,
+          "bytes": 6869287,
+          "files": 4,
+          "complexity": 0,
+          "percentOfLines": 2.4,
+          "percentOfCode": 3,
+          "percentOfBytes": 8
+        },
+        {
+          "name": "C++ Header",
+          "lines": 54588,
+          "code": 39746,
+          "comments": 6502,
+          "blanks": 8340,
+          "bytes": 2172725,
+          "files": 91,
+          "complexity": 4427,
+          "percentOfLines": 2.8,
+          "percentOfCode": 2.6,
+          "percentOfBytes": 2.5
+        },
+        {
+          "name": "XML",
+          "lines": 37711,
+          "code": 33163,
+          "comments": 4399,
+          "blanks": 149,
+          "bytes": 2091954,
+          "files": 83,
+          "complexity": 0,
+          "percentOfLines": 1.9,
+          "percentOfCode": 2.2,
+          "percentOfBytes": 2.4
+        },
+        {
+          "name": "C++",
+          "lines": 32541,
+          "code": 24202,
+          "comments": 2463,
+          "blanks": 5876,
+          "bytes": 1061830,
+          "files": 87,
+          "complexity": 3561,
+          "percentOfLines": 1.7,
+          "percentOfCode": 1.6,
+          "percentOfBytes": 1.2
+        },
+        {
+          "name": "Python",
+          "lines": 23835,
+          "code": 19644,
+          "comments": 2304,
+          "blanks": 1887,
+          "bytes": 547081,
+          "files": 33,
+          "complexity": 1023,
+          "percentOfLines": 1.2,
+          "percentOfCode": 1.3,
+          "percentOfBytes": 0.6
+        },
+        {
+          "name": "m4",
+          "lines": 27090,
+          "code": 19470,
+          "comments": 4923,
+          "blanks": 2697,
+          "bytes": 975675,
+          "files": 12,
+          "complexity": 0,
+          "percentOfLines": 1.4,
+          "percentOfCode": 1.3,
+          "percentOfBytes": 1.1
+        },
+        {
+          "name": "Objective C",
+          "lines": 18432,
+          "code": 10282,
+          "comments": 5365,
+          "blanks": 2785,
+          "bytes": 492554,
+          "files": 55,
+          "complexity": 757,
+          "percentOfLines": 1,
+          "percentOfCode": 0.7,
+          "percentOfBytes": 0.6
+        },
+        {
+          "name": "D",
+          "lines": 7962,
+          "code": 7962,
+          "comments": 0,
+          "blanks": 0,
+          "bytes": 971908,
+          "files": 224,
+          "complexity": 0,
+          "percentOfLines": 0.4,
+          "percentOfCode": 0.5,
+          "percentOfBytes": 1.1
+        },
+        {
+          "name": "Plain Text",
+          "lines": 8791,
+          "code": 7074,
+          "comments": 0,
+          "blanks": 1717,
+          "bytes": 346558,
+          "files": 51,
+          "complexity": 0,
+          "percentOfLines": 0.5,
+          "percentOfCode": 0.5,
+          "percentOfBytes": 0.4
+        },
+        {
+          "name": "Makefile",
+          "lines": 19452,
+          "code": 5896,
+          "comments": 8793,
+          "blanks": 4763,
+          "bytes": 521359,
+          "files": 297,
+          "complexity": 617,
+          "percentOfLines": 1,
+          "percentOfCode": 0.4,
+          "percentOfBytes": 0.6
+        },
+        {
+          "name": "Properties File",
+          "lines": 2043,
+          "code": 1767,
+          "comments": 275,
+          "blanks": 1,
+          "bytes": 78060,
+          "files": 48,
+          "complexity": 0,
+          "percentOfLines": 0.1,
+          "percentOfCode": 0.1,
+          "percentOfBytes": 0.1
+        },
+        {
+          "name": "CMake",
+          "lines": 2304,
+          "code": 1470,
+          "comments": 542,
+          "blanks": 292,
+          "bytes": 78842,
+          "files": 24,
+          "complexity": 169,
+          "percentOfLines": 0.1,
+          "percentOfCode": 0.1,
+          "percentOfBytes": 0.1
+        },
+        {
+          "name": "Autoconf",
+          "lines": 2757,
+          "code": 1353,
+          "comments": 831,
+          "blanks": 573,
+          "bytes": 92491,
+          "files": 15,
+          "complexity": 132,
+          "percentOfLines": 0.1,
+          "percentOfCode": 0.1,
+          "percentOfBytes": 0.1
+        },
+        {
+          "name": "Perl",
+          "lines": 1644,
+          "code": 1263,
+          "comments": 138,
+          "blanks": 243,
+          "bytes": 38942,
+          "files": 3,
+          "complexity": 99,
+          "percentOfLines": 0.1,
+          "percentOfCode": 0.1,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "SVG",
+          "lines": 675,
+          "code": 671,
+          "comments": 2,
+          "blanks": 2,
+          "bytes": 28292,
+          "files": 2,
+          "complexity": 0,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "AWK",
+          "lines": 543,
+          "code": 426,
+          "comments": 3,
+          "blanks": 114,
+          "bytes": 12067,
+          "files": 3,
+          "complexity": 93,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "Batch",
+          "lines": 440,
+          "code": 310,
+          "comments": 44,
+          "blanks": 86,
+          "bytes": 54820,
+          "files": 9,
+          "complexity": 100,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0.1
+        },
+        {
+          "name": "Markdown",
+          "lines": 330,
+          "code": 245,
+          "comments": 0,
+          "blanks": 85,
+          "bytes": 28305,
+          "files": 5,
+          "complexity": 0,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "Rich Text Format",
+          "lines": 209,
+          "code": 204,
+          "comments": 0,
+          "blanks": 5,
+          "bytes": 10116,
+          "files": 3,
+          "complexity": 0,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "BASH",
+          "lines": 152,
+          "code": 106,
+          "comments": 30,
+          "blanks": 16,
+          "bytes": 3104,
+          "files": 2,
+          "complexity": 12,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "License",
+          "lines": 65,
+          "code": 51,
+          "comments": 0,
+          "blanks": 14,
+          "bytes": 4488,
+          "files": 3,
+          "complexity": 0,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "YAML",
+          "lines": 41,
+          "code": 30,
+          "comments": 1,
+          "blanks": 10,
+          "bytes": 1223,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "nuspec",
+          "lines": 21,
+          "code": 21,
+          "comments": 0,
+          "blanks": 0,
+          "bytes": 1016,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "JavaServer Pages",
+          "lines": 17,
+          "code": 16,
+          "comments": 0,
+          "blanks": 1,
+          "bytes": 372,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "sed",
+          "lines": 15,
+          "code": 9,
+          "comments": 3,
+          "blanks": 3,
+          "bytes": 713,
+          "files": 3,
+          "complexity": 0,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        }
+      ],
+      "summary": {
+        "lines": 1934709,
+        "code": 1529742,
+        "files": 3090,
+        "complexity": 124981,
+        "traditionalCost": 24847316,
+        "aiCost": 6336066,
+        "traditionalMonths": 5297.37,
+        "aiMonths": 1350.83
+      },
+      "detailsFile": "repos/ios-audio-demo-for-quorum-language.json"
+    },
+    {
+      "id": "private-2f085696cc29",
+      "sourceRef": "private:2f085696cc29443c",
+      "name": "Private Project 116",
+      "url": null,
+      "description": "Private repository",
+      "lastUpdated": "2026-11-17T17:34:58Z",
+      "primaryLanguage": "JSON",
+      "isPrivate": true,
+      "isAnonymized": true,
+      "projectTags": [
+        {
+          "label": "Web",
+          "confidence": 0.78
+        },
+        {
+          "label": "Backend",
+          "confidence": 0.22
+        }
+      ],
+      "languages": [
+        {
+          "name": "JSON",
+          "lines": 270506,
+          "code": 270491,
+          "comments": 0,
+          "blanks": 15,
+          "bytes": 13273400,
+          "files": 204,
+          "complexity": 0,
+          "percentOfLines": 88.3,
+          "percentOfCode": 91.2,
+          "percentOfBytes": 66.2
+        },
+        {
+          "name": "HTML",
+          "lines": 9382,
+          "code": 8874,
+          "comments": 12,
+          "blanks": 496,
+          "bytes": 4045473,
+          "files": 3,
+          "complexity": 0,
+          "percentOfLines": 3.1,
+          "percentOfCode": 3,
+          "percentOfBytes": 20.2
+        },
+        {
+          "name": "Markdown",
+          "lines": 12622,
+          "code": 8823,
+          "comments": 0,
+          "blanks": 3799,
+          "bytes": 2148681,
+          "files": 64,
+          "complexity": 0,
+          "percentOfLines": 4.1,
+          "percentOfCode": 3,
+          "percentOfBytes": 10.7
+        },
+        {
+          "name": "TypeScript",
+          "lines": 10142,
+          "code": 5900,
+          "comments": 3648,
+          "blanks": 594,
+          "bytes": 384571,
+          "files": 51,
+          "complexity": 731,
+          "percentOfLines": 3.3,
+          "percentOfCode": 2,
+          "percentOfBytes": 1.9
+        },
+        {
+          "name": "Python",
+          "lines": 2113,
+          "code": 1184,
+          "comments": 712,
+          "blanks": 217,
+          "bytes": 78012,
+          "files": 1,
+          "complexity": 235,
+          "percentOfLines": 0.7,
+          "percentOfCode": 0.4,
+          "percentOfBytes": 0.4
+        },
+        {
+          "name": "JavaScript",
+          "lines": 968,
+          "code": 655,
+          "comments": 255,
+          "blanks": 58,
+          "bytes": 52118,
+          "files": 5,
+          "complexity": 397,
+          "percentOfLines": 0.3,
+          "percentOfCode": 0.2,
+          "percentOfBytes": 0.3
+        },
+        {
+          "name": "CSS",
+          "lines": 349,
+          "code": 345,
+          "comments": 4,
+          "blanks": 0,
+          "bytes": 32751,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 0.1,
+          "percentOfCode": 0.1,
+          "percentOfBytes": 0.2
+        },
+        {
+          "name": "Plain Text",
+          "lines": 260,
+          "code": 248,
+          "comments": 0,
+          "blanks": 12,
+          "bytes": 36541,
+          "files": 14,
+          "complexity": 0,
+          "percentOfLines": 0.1,
+          "percentOfCode": 0.1,
+          "percentOfBytes": 0.2
+        },
+        {
+          "name": "TypeScript Typings",
+          "lines": 6,
+          "code": 0,
+          "comments": 6,
+          "blanks": 0,
+          "bytes": 206,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        }
+      ],
+      "summary": {
+        "lines": 306348,
+        "code": 296520,
+        "files": 344,
+        "complexity": 1363,
+        "traditionalCost": 4436976,
+        "aiCost": 1131429,
+        "traditionalMonths": 945.95,
+        "aiMonths": 241.22
+      },
+      "detailsFile": "repos/private-2f085696cc29.json"
+    },
     {
       "id": "riz",
       "sourceRef": "public:jamesemerson112/riz",
