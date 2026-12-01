@@ -1,46 +1,46 @@
 {
   "version": "1.1.0",
-  "generatedAt": "2026-11-30T11:20:10.829Z",
-  "lastFullScan": "2026-11-01T09:56:25.991Z",
-  "lastIncrementalScan": "2026-11-30T11:20:10.829Z",
-  "reposScannedThisRun": 0,
-  "reposReusedThisRun": 249,
+  "generatedAt": "2026-12-01T20:12:02.279Z",
+  "lastFullScan": "2026-12-01T20:12:02.279Z",
+  "lastIncrementalScan": "2026-12-01T20:12:02.279Z",
+  "reposScannedThisRun": 249,
+  "reposReusedThisRun": 0,
   "totalPublicRepos": 132,
   "totalPrivateRepos": 117,
   "totalRepos": 249,
   "portfolioTotals": {
-    "totalLines": 8615442,
-    "totalCode": 7503424,
-    "totalComments": 517867,
-    "totalBlanks": 594151,
-    "totalFiles": 26070,
-    "totalBytes": 664743259,
-    "totalComplexity": 382022,
+    "totalLines": 8810266,
+    "totalCode": 7689516,
+    "totalComments": 523519,
+    "totalBlanks": 597231,
+    "totalFiles": 30603,
+    "totalBytes": 673344790,
+    "totalComplexity": 384998,
     "estimatedValue": {
-      "standardCost": 112796305,
-      "totalEffort": 24047.79,
-      "avgTime": 96.58,
+      "standardCost": 115669423,
+      "totalEffort": 24660.34,
+      "avgTime": 99.04,
       "avgPeople": 0
     },
     "soloDeveloper": {
-      "fullTimeMonths": 24047.79,
-      "fullTimeYears": 2004,
-      "fullTimeWeeks": 104127,
+      "fullTimeMonths": 24660.34,
+      "fullTimeYears": 2055,
+      "fullTimeWeeks": 106779,
       "description": "Total time if developed alone, full-time"
     },
     "languages": {
       "JavaScript": {
         "repos": 113,
-        "totalLines": 1124674,
-        "totalCode": 997617,
-        "percentOfTotal": 13.1,
-        "averagePerRepo": 9953
+        "totalLines": 1125548,
+        "totalCode": 998393,
+        "percentOfTotal": 12.8,
+        "averagePerRepo": 9961
       },
       "C": {
         "repos": 15,
         "totalLines": 521247,
         "totalCode": 345974,
-        "percentOfTotal": 6.1,
+        "percentOfTotal": 5.9,
         "averagePerRepo": 34750
       },
       "MSBuild": {
@@ -51,25 +51,25 @@
         "averagePerRepo": 116187
       },
       "Shell": {
-        "repos": 32,
-        "totalLines": 130860,
-        "totalCode": 95845,
+        "repos": 33,
+        "totalLines": 130966,
+        "totalCode": 95923,
         "percentOfTotal": 1.5,
-        "averagePerRepo": 4089
+        "averagePerRepo": 3969
       },
       "C Header": {
         "repos": 11,
         "totalLines": 633343,
         "totalCode": 492716,
-        "percentOfTotal": 7.4,
+        "percentOfTotal": 7.2,
         "averagePerRepo": 57577
       },
       "HTML": {
         "repos": 110,
-        "totalLines": 179668,
-        "totalCode": 159747,
+        "totalLines": 182489,
+        "totalCode": 162466,
         "percentOfTotal": 2.1,
-        "averagePerRepo": 1633
+        "averagePerRepo": 1659
       },
       "Java": {
         "repos": 2,
@@ -108,10 +108,10 @@
       },
       "Python": {
         "repos": 98,
-        "totalLines": 615058,
-        "totalCode": 442899,
+        "totalLines": 624486,
+        "totalCode": 449779,
         "percentOfTotal": 7.1,
-        "averagePerRepo": 6276
+        "averagePerRepo": 6372
       },
       "m4": {
         "repos": 1,
@@ -135,17 +135,17 @@
         "averagePerRepo": 7962
       },
       "Plain Text": {
-        "repos": 101,
-        "totalLines": 1265638,
-        "totalCode": 1205030,
-        "percentOfTotal": 14.7,
-        "averagePerRepo": 12531
+        "repos": 100,
+        "totalLines": 1265636,
+        "totalCode": 1205028,
+        "percentOfTotal": 14.4,
+        "averagePerRepo": 12656
       },
       "Makefile": {
         "repos": 20,
         "totalLines": 21939,
         "totalCode": 7534,
-        "percentOfTotal": 0.3,
+        "percentOfTotal": 0.2,
         "averagePerRepo": 1097
       },
       "Properties File": {
@@ -178,8 +178,8 @@
       },
       "SVG": {
         "repos": 51,
-        "totalLines": 4780,
-        "totalCode": 4711,
+        "totalLines": 4798,
+        "totalCode": 4729,
         "percentOfTotal": 0.1,
         "averagePerRepo": 94
       },
@@ -199,10 +199,10 @@
       },
       "Markdown": {
         "repos": 233,
-        "totalLines": 437072,
-        "totalCode": 331261,
-        "percentOfTotal": 5.1,
-        "averagePerRepo": 1876
+        "totalLines": 438569,
+        "totalCode": 332324,
+        "percentOfTotal": 5,
+        "averagePerRepo": 1882
       },
       "Rich Text Format": {
         "repos": 1,
@@ -255,24 +255,24 @@
       },
       "JSON": {
         "repos": 138,
-        "totalLines": 1580370,
-        "totalCode": 1580241,
-        "percentOfTotal": 18.3,
-        "averagePerRepo": 11452
+        "totalLines": 1740692,
+        "totalCode": 1740563,
+        "percentOfTotal": 19.8,
+        "averagePerRepo": 12614
       },
       "TypeScript": {
         "repos": 50,
-        "totalLines": 246639,
-        "totalCode": 200935,
+        "totalLines": 256750,
+        "totalCode": 209163,
         "percentOfTotal": 2.9,
-        "averagePerRepo": 4933
+        "averagePerRepo": 5135
       },
       "CSS": {
         "repos": 106,
-        "totalLines": 48599,
-        "totalCode": 41195,
+        "totalLines": 49779,
+        "totalCode": 42185,
         "percentOfTotal": 0.6,
-        "averagePerRepo": 458
+        "averagePerRepo": 470
       },
       "TypeScript Typings": {
         "repos": 24,
@@ -282,11 +282,11 @@
         "averagePerRepo": 2181
       },
       "JSONL": {
-        "repos": 6,
-        "totalLines": 749311,
-        "totalCode": 749310,
-        "percentOfTotal": 8.7,
-        "averagePerRepo": 124885
+        "repos": 7,
+        "totalLines": 749312,
+        "totalCode": 749311,
+        "percentOfTotal": 8.5,
+        "averagePerRepo": 107045
       },
       "Patch": {
         "repos": 2,
@@ -297,24 +297,24 @@
       },
       "TOML": {
         "repos": 34,
-        "totalLines": 3014,
-        "totalCode": 2088,
+        "totalLines": 3020,
+        "totalCode": 2093,
         "percentOfTotal": 0,
         "averagePerRepo": 89
       },
       "Rust": {
         "repos": 18,
-        "totalLines": 210206,
-        "totalCode": 156538,
-        "percentOfTotal": 2.4,
-        "averagePerRepo": 11678
+        "totalLines": 218606,
+        "totalCode": 161529,
+        "percentOfTotal": 2.5,
+        "averagePerRepo": 12145
       },
       "SQL": {
         "repos": 11,
-        "totalLines": 4907,
-        "totalCode": 3089,
+        "totalLines": 4969,
+        "totalCode": 3112,
         "percentOfTotal": 0.1,
-        "averagePerRepo": 446
+        "averagePerRepo": 452
       },
       "Svelte": {
         "repos": 7,
@@ -376,7 +376,7 @@
         "repos": 1,
         "totalLines": 4343,
         "totalCode": 2599,
-        "percentOfTotal": 0.1,
+        "percentOfTotal": 0,
         "averagePerRepo": 4343
       },
       "Windows Resource-Definition Script": {
@@ -1416,16 +1416,16 @@
       "languages": [
         {
           "name": "SVG",
-          "lines": 1313,
-          "code": 1313,
+          "lines": 1331,
+          "code": 1331,
           "comments": 0,
           "blanks": 0,
-          "bytes": 151323,
+          "bytes": 153370,
           "files": 1,
           "complexity": 0,
-          "percentOfLines": 89.9,
-          "percentOfCode": 92.6,
-          "percentOfBytes": 90.9
+          "percentOfLines": 90,
+          "percentOfCode": 92.7,
+          "percentOfBytes": 91
         },
         {
           "name": "Markdown",
@@ -1436,9 +1436,9 @@
           "bytes": 13455,
           "files": 2,
           "complexity": 0,
-          "percentOfLines": 7.6,
+          "percentOfLines": 7.5,
           "percentOfCode": 5.2,
-          "percentOfBytes": 8.1
+          "percentOfBytes": 8
         },
         {
           "name": "YAML",
@@ -1455,14 +1455,14 @@
         }
       ],
       "summary": {
-        "lines": 1461,
-        "code": 1418,
+        "lines": 1479,
+        "code": 1436,
         "files": 4,
         "complexity": 0,
-        "traditionalCost": 16244,
-        "aiCost": 4142,
-        "traditionalMonths": 3.46,
-        "aiMonths": 0.88
+        "traditionalCost": 16460,
+        "aiCost": 4197,
+        "traditionalMonths": 3.51,
+        "aiMonths": 0.89
       },
       "detailsFile": "repos/jamesemerson112.json"
     },
@@ -1968,16 +1968,16 @@
       "languages": [
         {
           "name": "JSON",
-          "lines": 97427,
-          "code": 97427,
+          "lines": 100247,
+          "code": 100247,
           "comments": 0,
           "blanks": 0,
-          "bytes": 2302919,
-          "files": 252,
+          "bytes": 2368329,
+          "files": 255,
           "complexity": 0,
-          "percentOfLines": 85.7,
-          "percentOfCode": 87.8,
-          "percentOfBytes": 82.2
+          "percentOfLines": 86.1,
+          "percentOfCode": 88.1,
+          "percentOfBytes": 82.6
         },
         {
           "name": "Svelte",
@@ -1988,9 +1988,9 @@
           "bytes": 178066,
           "files": 21,
           "complexity": 340,
-          "percentOfLines": 5.9,
-          "percentOfCode": 5.2,
-          "percentOfBytes": 6.4
+          "percentOfLines": 5.8,
+          "percentOfCode": 5.1,
+          "percentOfBytes": 6.2
         },
         {
           "name": "JavaScript",
@@ -2001,9 +2001,9 @@
           "bytes": 179794,
           "files": 43,
           "complexity": 267,
-          "percentOfLines": 4.8,
-          "percentOfCode": 4.1,
-          "percentOfBytes": 6.4
+          "percentOfLines": 4.7,
+          "percentOfCode": 4,
+          "percentOfBytes": 6.3
         },
         {
           "name": "TypeScript",
@@ -2014,9 +2014,9 @@
           "bytes": 64221,
           "files": 21,
           "complexity": 326,
-          "percentOfLines": 1.8,
-          "percentOfCode": 1.5,
-          "percentOfBytes": 2.3
+          "percentOfLines": 1.7,
+          "percentOfCode": 1.4,
+          "percentOfBytes": 2.2
         },
         {
           "name": "Markdown",
@@ -2027,7 +2027,7 @@
           "bytes": 41815,
           "files": 11,
           "complexity": 0,
-          "percentOfLines": 0.8,
+          "percentOfLines": 0.7,
           "percentOfCode": 0.6,
           "percentOfBytes": 1.5
         },
@@ -2137,14 +2137,14 @@
         }
       ],
       "summary": {
-        "lines": 113674,
-        "code": 110995,
-        "files": 361,
+        "lines": 116494,
+        "code": 113815,
+        "files": 364,
         "complexity": 933,
-        "traditionalCost": 1581244,
-        "aiCost": 403217,
-        "traditionalMonths": 337.12,
-        "aiMonths": 85.96
+        "traditionalCost": 1623454,
+        "aiCost": 413981,
+        "traditionalMonths": 346.12,
+        "aiMonths": 88.26
       },
       "detailsFile": "repos/jamesemerson112-github-io.json"
     },
@@ -2175,25 +2175,25 @@
           "code": 1699,
           "comments": 0,
           "blanks": 416,
-          "bytes": 80653,
+          "bytes": 82768,
           "files": 3,
           "complexity": 0,
-          "percentOfLines": 58.6,
-          "percentOfCode": 60.6,
-          "percentOfBytes": 61.7
+          "percentOfLines": 57.6,
+          "percentOfCode": 59.4,
+          "percentOfBytes": 60.9
         },
         {
           "name": "Python",
-          "lines": 1355,
-          "code": 968,
+          "lines": 1415,
+          "code": 1026,
           "comments": 162,
-          "blanks": 225,
-          "bytes": 46142,
-          "files": 12,
-          "complexity": 126,
-          "percentOfLines": 37.5,
-          "percentOfCode": 34.5,
-          "percentOfBytes": 35.3
+          "blanks": 227,
+          "bytes": 49186,
+          "files": 15,
+          "complexity": 136,
+          "percentOfLines": 38.6,
+          "percentOfCode": 35.9,
+          "percentOfBytes": 36.2
         },
         {
           "name": "JSON",
@@ -2201,12 +2201,12 @@
           "code": 116,
           "comments": 0,
           "blanks": 0,
-          "bytes": 3471,
+          "bytes": 3550,
           "files": 4,
           "complexity": 0,
           "percentOfLines": 3.2,
           "percentOfCode": 4.1,
-          "percentOfBytes": 2.7
+          "percentOfBytes": 2.6
         },
         {
           "name": "Plain Text",
@@ -2214,7 +2214,7 @@
           "code": 19,
           "comments": 0,
           "blanks": 5,
-          "bytes": 377,
+          "bytes": 401,
           "files": 1,
           "complexity": 0,
           "percentOfLines": 0.7,
@@ -2223,14 +2223,14 @@
         }
       ],
       "summary": {
-        "lines": 3610,
-        "code": 2802,
-        "files": 20,
-        "complexity": 126,
-        "traditionalCost": 33210,
-        "aiCost": 8469,
-        "traditionalMonths": 7.08,
-        "aiMonths": 1.81
+        "lines": 3670,
+        "code": 2860,
+        "files": 23,
+        "complexity": 136,
+        "traditionalCost": 33932,
+        "aiCost": 8653,
+        "traditionalMonths": 7.23,
+        "aiMonths": 1.84
       },
       "detailsFile": "repos/agentsforimpact.json"
     },
@@ -2580,39 +2580,39 @@
       "projectTags": [
         {
           "label": "Web",
-          "confidence": 0.72
+          "confidence": 0.71
         },
         {
           "label": "Backend",
-          "confidence": 0.28
+          "confidence": 0.29
         }
       ],
       "languages": [
         {
           "name": "JSON",
-          "lines": 163182,
-          "code": 163182,
+          "lines": 320609,
+          "code": 320609,
           "comments": 0,
           "blanks": 0,
-          "bytes": 7782129,
-          "files": 3827,
+          "bytes": 14579229,
+          "files": 8286,
           "complexity": 0,
-          "percentOfLines": 84.8,
-          "percentOfCode": 86.4,
-          "percentOfBytes": 85.2
+          "percentOfLines": 91,
+          "percentOfCode": 92,
+          "percentOfBytes": 90.7
         },
         {
           "name": "TypeScript",
-          "lines": 15178,
-          "code": 12974,
+          "lines": 15202,
+          "code": 12994,
           "comments": 1295,
-          "blanks": 909,
-          "bytes": 701476,
-          "files": 89,
-          "complexity": 3051,
-          "percentOfLines": 7.9,
-          "percentOfCode": 6.9,
-          "percentOfBytes": 7.7
+          "blanks": 913,
+          "bytes": 702957,
+          "files": 90,
+          "complexity": 3055,
+          "percentOfLines": 4.3,
+          "percentOfCode": 3.7,
+          "percentOfBytes": 4.4
         },
         {
           "name": "Svelte",
@@ -2623,35 +2623,48 @@
           "bytes": 322181,
           "files": 37,
           "complexity": 1090,
-          "percentOfLines": 4.9,
-          "percentOfCode": 4.7,
-          "percentOfBytes": 3.5
+          "percentOfLines": 2.7,
+          "percentOfCode": 2.6,
+          "percentOfBytes": 2
         },
         {
           "name": "JavaScript",
-          "lines": 1944,
-          "code": 1682,
-          "comments": 180,
-          "blanks": 82,
-          "bytes": 115042,
-          "files": 7,
-          "complexity": 455,
-          "percentOfLines": 1,
-          "percentOfCode": 0.9,
-          "percentOfBytes": 1.3
+          "lines": 2818,
+          "code": 2458,
+          "comments": 247,
+          "blanks": 113,
+          "bytes": 157369,
+          "files": 11,
+          "complexity": 523,
+          "percentOfLines": 0.8,
+          "percentOfCode": 0.7,
+          "percentOfBytes": 1
         },
         {
           "name": "Markdown",
-          "lines": 2100,
-          "code": 1669,
+          "lines": 2269,
+          "code": 1801,
           "comments": 0,
-          "blanks": 431,
-          "bytes": 198471,
-          "files": 19,
+          "blanks": 468,
+          "bytes": 219009,
+          "files": 23,
           "complexity": 0,
-          "percentOfLines": 1.1,
-          "percentOfCode": 0.9,
-          "percentOfBytes": 2.2
+          "percentOfLines": 0.6,
+          "percentOfCode": 0.5,
+          "percentOfBytes": 1.4
+        },
+        {
+          "name": "Python",
+          "lines": 1296,
+          "code": 1062,
+          "comments": 69,
+          "blanks": 165,
+          "bytes": 70074,
+          "files": 5,
+          "complexity": 127,
+          "percentOfLines": 0.4,
+          "percentOfCode": 0.3,
+          "percentOfBytes": 0.4
         },
         {
           "name": "CSS",
@@ -2662,9 +2675,22 @@
           "bytes": 6964,
           "files": 1,
           "complexity": 0,
-          "percentOfLines": 0.2,
+          "percentOfLines": 0.1,
           "percentOfCode": 0.1,
-          "percentOfBytes": 0.1
+          "percentOfBytes": 0
+        },
+        {
+          "name": "Shell",
+          "lines": 106,
+          "code": 78,
+          "comments": 20,
+          "blanks": 8,
+          "bytes": 6618,
+          "files": 2,
+          "complexity": 19,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
         },
         {
           "name": "YAML",
@@ -2706,19 +2732,6 @@
           "percentOfBytes": 0
         },
         {
-          "name": "Python",
-          "lines": 16,
-          "code": 12,
-          "comments": 4,
-          "blanks": 0,
-          "bytes": 1357,
-          "files": 1,
-          "complexity": 6,
-          "percentOfLines": 0,
-          "percentOfCode": 0,
-          "percentOfBytes": 0
-        },
-        {
           "name": "TypeScript Typings",
           "lines": 16,
           "code": 10,
@@ -2733,14 +2746,14 @@
         }
       ],
       "summary": {
-        "lines": 192331,
-        "code": 188831,
-        "files": 3987,
-        "complexity": 4602,
-        "traditionalCost": 2762532,
-        "aiCost": 704446,
-        "traditionalMonths": 588.96,
-        "aiMonths": 150.19
+        "lines": 352211,
+        "code": 348314,
+        "files": 8461,
+        "complexity": 4814,
+        "traditionalCost": 5254118,
+        "aiCost": 1339800,
+        "traditionalMonths": 1120.16,
+        "aiMonths": 285.64
       },
       "detailsFile": "repos/political-election-research.json"
     },
@@ -2767,29 +2780,29 @@
       "languages": [
         {
           "name": "Rust",
-          "lines": 81331,
-          "code": 61420,
-          "comments": 15110,
-          "blanks": 4801,
-          "bytes": 3487701,
-          "files": 96,
-          "complexity": 4358,
-          "percentOfLines": 37.7,
-          "percentOfCode": 35.6,
-          "percentOfBytes": 14.7
+          "lines": 83302,
+          "code": 62968,
+          "comments": 15416,
+          "blanks": 4918,
+          "bytes": 3567261,
+          "files": 97,
+          "complexity": 4424,
+          "percentOfLines": 37,
+          "percentOfCode": 34.9,
+          "percentOfBytes": 14.8
         },
         {
           "name": "TypeScript",
-          "lines": 63342,
-          "code": 48516,
-          "comments": 9800,
-          "blanks": 5026,
-          "bytes": 2991313,
-          "files": 350,
-          "complexity": 5186,
-          "percentOfLines": 29.4,
-          "percentOfCode": 28.1,
-          "percentOfBytes": 12.6
+          "lines": 70626,
+          "code": 54234,
+          "comments": 10724,
+          "blanks": 5668,
+          "bytes": 3329090,
+          "files": 376,
+          "complexity": 5906,
+          "percentOfLines": 31.4,
+          "percentOfCode": 30.1,
+          "percentOfBytes": 13.8
         },
         {
           "name": "JavaScript",
@@ -2800,58 +2813,58 @@
           "bytes": 1286055,
           "files": 12,
           "complexity": 9013,
-          "percentOfLines": 14.5,
-          "percentOfCode": 17.4,
-          "percentOfBytes": 5.4
+          "percentOfLines": 13.9,
+          "percentOfCode": 16.7,
+          "percentOfBytes": 5.3
         },
         {
           "name": "Markdown",
-          "lines": 19432,
-          "code": 15061,
+          "lines": 19582,
+          "code": 15196,
           "comments": 0,
-          "blanks": 4371,
-          "bytes": 1378925,
+          "blanks": 4386,
+          "bytes": 1389264,
           "files": 76,
           "complexity": 0,
-          "percentOfLines": 9,
-          "percentOfCode": 8.7,
+          "percentOfLines": 8.7,
+          "percentOfCode": 8.4,
           "percentOfBytes": 5.8
         },
         {
           "name": "HTML",
-          "lines": 12220,
-          "code": 11760,
+          "lines": 12204,
+          "code": 11744,
           "comments": 25,
           "blanks": 435,
-          "bytes": 14130986,
+          "bytes": 14126533,
           "files": 15,
           "complexity": 0,
-          "percentOfLines": 5.7,
-          "percentOfCode": 6.8,
-          "percentOfBytes": 59.6
+          "percentOfLines": 5.4,
+          "percentOfCode": 6.5,
+          "percentOfBytes": 58.5
         },
         {
           "name": "JSON",
-          "lines": 3226,
-          "code": 3223,
+          "lines": 3284,
+          "code": 3281,
           "comments": 0,
           "blanks": 3,
-          "bytes": 107229,
+          "bytes": 111679,
           "files": 16,
           "complexity": 0,
           "percentOfLines": 1.5,
-          "percentOfCode": 1.9,
+          "percentOfCode": 1.8,
           "percentOfBytes": 0.5
         },
         {
           "name": "SQL",
-          "lines": 2083,
-          "code": 886,
-          "comments": 1080,
-          "blanks": 117,
-          "bytes": 131155,
-          "files": 44,
-          "complexity": 156,
+          "lines": 2145,
+          "code": 909,
+          "comments": 1118,
+          "blanks": 118,
+          "bytes": 134748,
+          "files": 47,
+          "complexity": 161,
           "percentOfLines": 1,
           "percentOfCode": 0.5,
           "percentOfBytes": 0.6
@@ -2940,7 +2953,7 @@
           "code": 41,
           "comments": 57,
           "blanks": 4,
-          "bytes": 6086,
+          "bytes": 6070,
           "files": 2,
           "complexity": 0,
           "percentOfLines": 0,
@@ -2988,14 +3001,14 @@
         }
       ],
       "summary": {
-        "lines": 215535,
-        "code": 172751,
-        "files": 643,
-        "complexity": 19028,
-        "traditionalCost": 2516066,
-        "aiCost": 641597,
-        "traditionalMonths": 536.42,
-        "aiMonths": 136.79
+        "lines": 225044,
+        "code": 180217,
+        "files": 673,
+        "complexity": 19819,
+        "traditionalCost": 2630364,
+        "aiCost": 670743,
+        "traditionalMonths": 560.79,
+        "aiMonths": 143
       },
       "detailsFile": "repos/private-f8cb709493f4.json"
     },
@@ -3012,39 +3025,52 @@
       "projectTags": [
         {
           "label": "Web",
-          "confidence": 0.91
+          "confidence": 0.75
         },
         {
-          "label": "Backend",
-          "confidence": 0.09
+          "label": "AI/ML",
+          "confidence": 0.25
         }
       ],
       "languages": [
         {
           "name": "Markdown",
-          "lines": 27209,
-          "code": 19082,
+          "lines": 28276,
+          "code": 19785,
           "comments": 0,
-          "blanks": 8127,
-          "bytes": 1451712,
-          "files": 120,
+          "blanks": 8491,
+          "bytes": 1556821,
+          "files": 130,
           "complexity": 0,
-          "percentOfLines": 65.2,
-          "percentOfCode": 60.4,
-          "percentOfBytes": 17.7
+          "percentOfLines": 53.2,
+          "percentOfCode": 49.3,
+          "percentOfBytes": 17.3
         },
         {
           "name": "HTML",
-          "lines": 10849,
-          "code": 9868,
-          "comments": 149,
-          "blanks": 832,
-          "bytes": 666318,
-          "files": 12,
+          "lines": 13686,
+          "code": 12603,
+          "comments": 160,
+          "blanks": 923,
+          "bytes": 934172,
+          "files": 13,
           "complexity": 0,
-          "percentOfLines": 26,
-          "percentOfCode": 31.3,
-          "percentOfBytes": 8.1
+          "percentOfLines": 25.7,
+          "percentOfCode": 31.4,
+          "percentOfBytes": 10.4
+        },
+        {
+          "name": "Python",
+          "lines": 7784,
+          "code": 5337,
+          "comments": 1814,
+          "blanks": 633,
+          "bytes": 408055,
+          "files": 9,
+          "complexity": 872,
+          "percentOfLines": 14.6,
+          "percentOfCode": 13.3,
+          "percentOfBytes": 4.5
         },
         {
           "name": "TypeScript",
@@ -3055,9 +3081,9 @@
           "bytes": 65964,
           "files": 13,
           "complexity": 245,
-          "percentOfLines": 3.9,
-          "percentOfCode": 4.8,
-          "percentOfBytes": 0.8
+          "percentOfLines": 3.1,
+          "percentOfCode": 3.8,
+          "percentOfBytes": 0.7
         },
         {
           "name": "Plain Text",
@@ -3068,8 +3094,8 @@
           "bytes": 18308,
           "files": 1,
           "complexity": 0,
-          "percentOfLines": 0.9,
-          "percentOfCode": 1,
+          "percentOfLines": 0.7,
+          "percentOfCode": 0.8,
           "percentOfBytes": 0.2
         },
         {
@@ -3081,9 +3107,9 @@
           "bytes": 3593678,
           "files": 6,
           "complexity": 3152,
-          "percentOfLines": 2.5,
-          "percentOfCode": 0.9,
-          "percentOfBytes": 43.7
+          "percentOfLines": 2,
+          "percentOfCode": 0.7,
+          "percentOfBytes": 40
         },
         {
           "name": "CSS",
@@ -3094,22 +3120,9 @@
           "bytes": 109324,
           "files": 3,
           "complexity": 0,
-          "percentOfLines": 0.6,
-          "percentOfCode": 0.7,
-          "percentOfBytes": 1.3
-        },
-        {
-          "name": "Python",
-          "lines": 282,
-          "code": 193,
-          "comments": 44,
-          "blanks": 45,
-          "bytes": 10352,
-          "files": 1,
-          "complexity": 24,
-          "percentOfLines": 0.7,
+          "percentOfLines": 0.5,
           "percentOfCode": 0.6,
-          "percentOfBytes": 0.1
+          "percentOfBytes": 1.2
         },
         {
           "name": "JSON",
@@ -3121,8 +3134,8 @@
           "files": 6,
           "complexity": 0,
           "percentOfLines": 0.2,
-          "percentOfCode": 0.3,
-          "percentOfBytes": 28
+          "percentOfCode": 0.2,
+          "percentOfBytes": 25.6
         },
         {
           "name": "TypeScript Typings",
@@ -3139,14 +3152,14 @@
         }
       ],
       "summary": {
-        "lines": 41746,
-        "code": 31575,
-        "files": 163,
-        "complexity": 3421,
-        "traditionalCost": 422417,
-        "aiCost": 107716,
-        "traditionalMonths": 90.06,
-        "aiMonths": 22.96
+        "lines": 53152,
+        "code": 40157,
+        "files": 182,
+        "complexity": 4269,
+        "traditionalCost": 543726,
+        "aiCost": 138650,
+        "traditionalMonths": 115.92,
+        "aiMonths": 29.56
       },
       "detailsFile": "repos/james-neural-network-study.json"
     },
@@ -3173,42 +3186,42 @@
       "languages": [
         {
           "name": "Python",
-          "lines": 2022,
-          "code": 1370,
-          "comments": 199,
-          "blanks": 453,
-          "bytes": 55812,
-          "files": 61,
-          "complexity": 385,
-          "percentOfLines": 85.3,
-          "percentOfCode": 84.6,
-          "percentOfBytes": 81.2
+          "lines": 2144,
+          "code": 1475,
+          "comments": 202,
+          "blanks": 467,
+          "bytes": 59462,
+          "files": 69,
+          "complexity": 411,
+          "percentOfLines": 77.9,
+          "percentOfCode": 77.1,
+          "percentOfBytes": 74.3
         },
         {
           "name": "Rust",
-          "lines": 183,
-          "code": 127,
-          "comments": 42,
-          "blanks": 14,
-          "bytes": 5838,
-          "files": 7,
-          "complexity": 17,
-          "percentOfLines": 7.7,
-          "percentOfCode": 7.8,
-          "percentOfBytes": 8.5
+          "lines": 440,
+          "code": 315,
+          "comments": 83,
+          "blanks": 42,
+          "bytes": 13407,
+          "files": 12,
+          "complexity": 50,
+          "percentOfLines": 16,
+          "percentOfCode": 16.5,
+          "percentOfBytes": 16.8
         },
         {
           "name": "Markdown",
-          "lines": 159,
-          "code": 117,
+          "lines": 161,
+          "code": 118,
           "comments": 0,
-          "blanks": 42,
-          "bytes": 6999,
+          "blanks": 43,
+          "bytes": 7053,
           "files": 2,
           "complexity": 0,
-          "percentOfLines": 6.7,
-          "percentOfCode": 7.2,
-          "percentOfBytes": 10.2
+          "percentOfLines": 5.9,
+          "percentOfCode": 6.2,
+          "percentOfBytes": 8.8
         },
         {
           "name": "TOML",
@@ -3219,20 +3232,20 @@
           "bytes": 79,
           "files": 1,
           "complexity": 0,
-          "percentOfLines": 0.3,
+          "percentOfLines": 0.2,
           "percentOfCode": 0.3,
           "percentOfBytes": 0.1
         }
       ],
       "summary": {
-        "lines": 2370,
-        "code": 1619,
-        "files": 71,
-        "complexity": 402,
-        "traditionalCost": 18670,
-        "aiCost": 4761,
-        "traditionalMonths": 3.98,
-        "aiMonths": 1.01
+        "lines": 2751,
+        "code": 1913,
+        "files": 84,
+        "complexity": 461,
+        "traditionalCost": 22245,
+        "aiCost": 5672,
+        "traditionalMonths": 4.74,
+        "aiMonths": 1.21
       },
       "detailsFile": "repos/neetcode-submissions.json"
     },
@@ -3243,57 +3256,70 @@
       "url": null,
       "description": "Private repository",
       "lastUpdated": "2026-11-02T13:07:39Z",
-      "primaryLanguage": "JSON",
+      "primaryLanguage": "Python",
       "isPrivate": true,
       "isAnonymized": true,
       "projectTags": [
         {
-          "label": "AI/ML",
+          "label": "Web",
           "confidence": 0.57
         },
         {
-          "label": "Web",
+          "label": "AI/ML",
           "confidence": 0.43
         }
       ],
       "languages": [
         {
-          "name": "JSON",
-          "lines": 4779,
-          "code": 4775,
-          "comments": 0,
-          "blanks": 4,
-          "bytes": 7944088,
-          "files": 1725,
-          "complexity": 0,
-          "percentOfLines": 28.7,
-          "percentOfCode": 35.4,
-          "percentOfBytes": 94.3
+          "name": "Python",
+          "lines": 7569,
+          "code": 5166,
+          "comments": 1372,
+          "blanks": 1031,
+          "bytes": 311026,
+          "files": 28,
+          "complexity": 1245,
+          "percentOfLines": 34.6,
+          "percentOfCode": 28.7,
+          "percentOfBytes": 3.6
         },
         {
-          "name": "Python",
-          "lines": 6431,
-          "code": 4227,
-          "comments": 1289,
-          "blanks": 915,
-          "bytes": 264089,
-          "files": 27,
-          "complexity": 860,
-          "percentOfLines": 38.6,
-          "percentOfCode": 31.3,
-          "percentOfBytes": 3.1
+          "name": "JSON",
+          "lines": 4796,
+          "code": 4792,
+          "comments": 0,
+          "blanks": 4,
+          "bytes": 7944534,
+          "files": 1727,
+          "complexity": 0,
+          "percentOfLines": 21.9,
+          "percentOfCode": 26.6,
+          "percentOfBytes": 92.3
         },
         {
           "name": "TypeScript",
-          "lines": 1136,
-          "code": 981,
-          "comments": 42,
-          "blanks": 113,
-          "bytes": 33814,
-          "files": 8,
-          "complexity": 219,
-          "percentOfLines": 6.8,
-          "percentOfCode": 7.3,
+          "lines": 3939,
+          "code": 3471,
+          "comments": 152,
+          "blanks": 316,
+          "bytes": 136426,
+          "files": 23,
+          "complexity": 689,
+          "percentOfLines": 18,
+          "percentOfCode": 19.3,
+          "percentOfBytes": 1.6
+        },
+        {
+          "name": "CSS",
+          "lines": 2232,
+          "code": 1869,
+          "comments": 30,
+          "blanks": 333,
+          "bytes": 38104,
+          "files": 5,
+          "complexity": 0,
+          "percentOfLines": 10.2,
+          "percentOfCode": 10.4,
           "percentOfBytes": 0.4
         },
         {
@@ -3305,8 +3331,8 @@
           "bytes": 34108,
           "files": 4,
           "complexity": 152,
-          "percentOfLines": 6.5,
-          "percentOfCode": 6.9,
+          "percentOfLines": 4.9,
+          "percentOfCode": 5.2,
           "percentOfBytes": 0.4
         },
         {
@@ -3318,35 +3344,22 @@
           "bytes": 57823,
           "files": 3,
           "complexity": 0,
-          "percentOfLines": 6.5,
-          "percentOfCode": 6.6,
+          "percentOfLines": 4.9,
+          "percentOfCode": 4.9,
           "percentOfBytes": 0.7
         },
         {
-          "name": "CSS",
-          "lines": 1052,
-          "code": 879,
-          "comments": 12,
-          "blanks": 161,
-          "bytes": 15934,
-          "files": 5,
-          "complexity": 0,
-          "percentOfLines": 6.3,
-          "percentOfCode": 6.5,
-          "percentOfBytes": 0.2
-        },
-        {
           "name": "Markdown",
-          "lines": 638,
-          "code": 424,
+          "lines": 732,
+          "code": 505,
           "comments": 0,
-          "blanks": 214,
-          "bytes": 49619,
+          "blanks": 227,
+          "bytes": 60440,
           "files": 9,
           "complexity": 0,
-          "percentOfLines": 3.8,
-          "percentOfCode": 3.1,
-          "percentOfBytes": 0.6
+          "percentOfLines": 3.3,
+          "percentOfCode": 2.8,
+          "percentOfBytes": 0.7
         },
         {
           "name": "HTML",
@@ -3357,8 +3370,8 @@
           "bytes": 13759,
           "files": 3,
           "complexity": 0,
-          "percentOfLines": 1.6,
-          "percentOfCode": 1.7,
+          "percentOfLines": 1.2,
+          "percentOfCode": 1.3,
           "percentOfBytes": 0.2
         },
         {
@@ -3370,8 +3383,8 @@
           "bytes": 8707,
           "files": 5,
           "complexity": 0,
-          "percentOfLines": 1.2,
-          "percentOfCode": 1.2,
+          "percentOfLines": 0.9,
+          "percentOfCode": 0.9,
           "percentOfBytes": 0.1
         },
         {
@@ -3384,19 +3397,32 @@
           "files": 1,
           "complexity": 0,
           "percentOfLines": 0,
-          "percentOfCode": 0.1,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        },
+        {
+          "name": "JSONL",
+          "lines": 1,
+          "code": 1,
+          "comments": 0,
+          "blanks": 0,
+          "bytes": 1051,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
           "percentOfBytes": 0
         }
       ],
       "summary": {
-        "lines": 16672,
-        "code": 13507,
-        "files": 1790,
-        "complexity": 1231,
-        "traditionalCost": 173188,
-        "aiCost": 44163,
-        "traditionalMonths": 36.92,
-        "aiMonths": 9.42
+        "lines": 21905,
+        "code": 18025,
+        "files": 1809,
+        "complexity": 2086,
+        "traditionalCost": 234477,
+        "aiCost": 59792,
+        "traditionalMonths": 49.99,
+        "aiMonths": 12.75
       },
       "detailsFile": "repos/private-c92fbb638c5b.json"
     },
@@ -4575,7 +4601,7 @@
           "code": 6082,
           "comments": 0,
           "blanks": 1605,
-          "bytes": 601328,
+          "bytes": 601416,
           "files": 34,
           "complexity": 0,
           "percentOfLines": 7.3,
@@ -4847,16 +4873,16 @@
       "languages": [
         {
           "name": "Rust",
-          "lines": 9753,
-          "code": 7786,
-          "comments": 859,
-          "blanks": 1108,
-          "bytes": 372483,
-          "files": 254,
-          "complexity": 551,
-          "percentOfLines": 84.1,
-          "percentOfCode": 85.8,
-          "percentOfBytes": 81.6
+          "lines": 15925,
+          "code": 11041,
+          "comments": 3207,
+          "blanks": 1677,
+          "bytes": 586191,
+          "files": 293,
+          "complexity": 826,
+          "percentOfLines": 93.1,
+          "percentOfCode": 92.7,
+          "percentOfBytes": 90.4
         },
         {
           "name": "Markdown",
@@ -4864,25 +4890,38 @@
           "code": 721,
           "comments": 0,
           "blanks": 261,
-          "bytes": 56395,
+          "bytes": 56374,
           "files": 3,
           "complexity": 0,
-          "percentOfLines": 8.5,
-          "percentOfCode": 7.9,
-          "percentOfBytes": 12.4
+          "percentOfLines": 5.7,
+          "percentOfCode": 6.1,
+          "percentOfBytes": 8.7
         },
         {
           "name": "Python",
-          "lines": 820,
-          "code": 524,
-          "comments": 160,
-          "blanks": 136,
-          "bytes": 26054,
-          "files": 71,
-          "complexity": 96,
-          "percentOfLines": 7.1,
-          "percentOfCode": 5.8,
-          "percentOfBytes": 5.7
+          "lines": 146,
+          "code": 108,
+          "comments": 8,
+          "blanks": 30,
+          "bytes": 4278,
+          "files": 4,
+          "complexity": 22,
+          "percentOfLines": 0.9,
+          "percentOfCode": 0.9,
+          "percentOfBytes": 0.7
+        },
+        {
+          "name": "TOML",
+          "lines": 20,
+          "code": 18,
+          "comments": 0,
+          "blanks": 2,
+          "bytes": 387,
+          "files": 2,
+          "complexity": 0,
+          "percentOfLines": 0.1,
+          "percentOfCode": 0.2,
+          "percentOfBytes": 0.1
         },
         {
           "name": "License",
@@ -4893,22 +4932,9 @@
           "bytes": 1072,
           "files": 1,
           "complexity": 0,
-          "percentOfLines": 0.2,
-          "percentOfCode": 0.2,
-          "percentOfBytes": 0.2
-        },
-        {
-          "name": "TOML",
-          "lines": 14,
-          "code": 13,
-          "comments": 0,
-          "blanks": 1,
-          "bytes": 298,
-          "files": 1,
-          "complexity": 0,
           "percentOfLines": 0.1,
           "percentOfCode": 0.1,
-          "percentOfBytes": 0.1
+          "percentOfBytes": 0.2
         },
         {
           "name": "JSON",
@@ -4922,30 +4948,17 @@
           "percentOfLines": 0.1,
           "percentOfCode": 0.1,
           "percentOfBytes": 0
-        },
-        {
-          "name": "Plain Text",
-          "lines": 2,
-          "code": 2,
-          "comments": 0,
-          "blanks": 0,
-          "bytes": 14,
-          "files": 1,
-          "complexity": 0,
-          "percentOfLines": 0,
-          "percentOfCode": 0,
-          "percentOfBytes": 0
         }
       ],
       "summary": {
-        "lines": 11602,
-        "code": 9073,
-        "files": 332,
-        "complexity": 647,
-        "traditionalCost": 114043,
-        "aiCost": 29081,
-        "traditionalMonths": 24.31,
-        "aiMonths": 6.2
+        "lines": 17104,
+        "code": 11915,
+        "files": 304,
+        "complexity": 848,
+        "traditionalCost": 151820,
+        "aiCost": 38714,
+        "traditionalMonths": 32.37,
+        "aiMonths": 8.25
       },
       "detailsFile": "repos/rust-learning.json"
     },
@@ -7096,11 +7109,11 @@
       "languages": [
         {
           "name": "Markdown",
-          "lines": 2899,
-          "code": 2239,
+          "lines": 2914,
+          "code": 2250,
           "comments": 0,
-          "blanks": 660,
-          "bytes": 217821,
+          "blanks": 664,
+          "bytes": 220552,
           "files": 29,
           "complexity": 0,
           "percentOfLines": 96.8,
@@ -7130,19 +7143,19 @@
           "files": 2,
           "complexity": 0,
           "percentOfLines": 1.2,
-          "percentOfCode": 1.6,
+          "percentOfCode": 1.5,
           "percentOfBytes": 0.4
         }
       ],
       "summary": {
-        "lines": 2996,
-        "code": 2317,
+        "lines": 3011,
+        "code": 2328,
         "files": 32,
         "complexity": 7,
-        "traditionalCost": 27202,
-        "aiCost": 6937,
-        "traditionalMonths": 5.8,
-        "aiMonths": 1.48
+        "traditionalCost": 27338,
+        "aiCost": 6971,
+        "traditionalMonths": 5.83,
+        "aiMonths": 1.49
       },
       "detailsFile": "repos/private-a63c7751e1b6.json"
     },

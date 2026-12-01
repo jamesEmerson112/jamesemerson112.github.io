@@ -1,6 +1,6 @@
 {
   "id": "agentsforimpact",
-  "scannedAt": "2026-11-16T09:18:32.740Z",
+  "scannedAt": "2026-12-01T20:09:54.078Z",
   "metadata": {
     "name": "AgentsForImpact",
     "fullName": "beaumont-code/AgentsForImpact",
@@ -21,14 +21,14 @@
   "sccRaw": [
     {
       "Name": "Python",
-      "Bytes": 46142,
+      "Bytes": 49186,
       "CodeBytes": 0,
-      "Lines": 1355,
-      "Code": 968,
+      "Lines": 1415,
+      "Code": 1026,
       "Comment": 162,
-      "Blank": 225,
-      "Complexity": 126,
-      "Count": 12,
+      "Blank": 227,
+      "Complexity": 136,
+      "Count": 15,
       "WeightedComplexity": 0,
       "Files": [],
       "LineLength": null,
@@ -36,7 +36,7 @@
     },
     {
       "Name": "JSON",
-      "Bytes": 3471,
+      "Bytes": 3550,
       "CodeBytes": 0,
       "Lines": 116,
       "Code": 116,
@@ -51,7 +51,7 @@
     },
     {
       "Name": "Markdown",
-      "Bytes": 80653,
+      "Bytes": 82768,
       "CodeBytes": 0,
       "Lines": 2115,
       "Code": 1699,
@@ -66,7 +66,7 @@
     },
     {
       "Name": "Plain Text",
-      "Bytes": 377,
+      "Bytes": 401,
       "CodeBytes": 0,
       "Lines": 24,
       "Code": 19,
@@ -82,16 +82,16 @@
   ],
   "computed": {
     "summary": {
-      "totalLines": 3610,
-      "totalCode": 2802,
+      "totalLines": 3670,
+      "totalCode": 2860,
       "totalComments": 162,
-      "totalBlanks": 646,
-      "totalBytes": 130643,
-      "totalFiles": 20,
+      "totalBlanks": 648,
+      "totalBytes": 135905,
+      "totalFiles": 23,
       "totalLanguages": 4,
-      "totalComplexity": 126,
+      "totalComplexity": 136,
       "primaryLanguage": "Markdown",
-      "primaryLanguagePercent": 60.6
+      "primaryLanguagePercent": 59.4
     },
     "languages": [
       {
@@ -100,25 +100,25 @@
         "code": 1699,
         "comments": 0,
         "blanks": 416,
-        "bytes": 80653,
+        "bytes": 82768,
         "files": 3,
         "complexity": 0,
-        "percentOfLines": 58.6,
-        "percentOfCode": 60.6,
-        "percentOfBytes": 61.7
+        "percentOfLines": 57.6,
+        "percentOfCode": 59.4,
+        "percentOfBytes": 60.9
       },
       {
         "name": "Python",
-        "lines": 1355,
-        "code": 968,
+        "lines": 1415,
+        "code": 1026,
         "comments": 162,
-        "blanks": 225,
-        "bytes": 46142,
-        "files": 12,
-        "complexity": 126,
-        "percentOfLines": 37.5,
-        "percentOfCode": 34.5,
-        "percentOfBytes": 35.3
+        "blanks": 227,
+        "bytes": 49186,
+        "files": 15,
+        "complexity": 136,
+        "percentOfLines": 38.6,
+        "percentOfCode": 35.9,
+        "percentOfBytes": 36.2
       },
       {
         "name": "JSON",
@@ -126,12 +126,12 @@
         "code": 116,
         "comments": 0,
         "blanks": 0,
-        "bytes": 3471,
+        "bytes": 3550,
         "files": 4,
         "complexity": 0,
         "percentOfLines": 3.2,
         "percentOfCode": 4.1,
-        "percentOfBytes": 2.7
+        "percentOfBytes": 2.6
       },
       {
         "name": "Plain Text",
@@ -139,7 +139,7 @@
         "code": 19,
         "comments": 0,
         "blanks": 5,
-        "bytes": 377,
+        "bytes": 401,
         "files": 1,
         "complexity": 0,
         "percentOfLines": 0.7,
@@ -159,21 +159,21 @@
     ],
     "cocomo": {
       "traditional": {
-        "kloc": 2.802,
-        "effort": 7.08,
-        "time": 5.26,
-        "people": 1.35,
-        "cost": 33210,
+        "kloc": 2.86,
+        "effort": 7.23,
+        "time": 5.3,
+        "people": 1.36,
+        "cost": 33932,
         "avgWage": 56286,
         "model": "organic",
         "description": "Traditional COCOMO estimate"
       },
       "aiAssisted": {
         "effectiveMultiplier": 0.255,
-        "effort": 1.81,
-        "time": 3.13,
+        "effort": 1.84,
+        "time": 3.15,
         "people": 0.58,
-        "cost": 8469,
+        "cost": 8653,
         "description": "With AI assistance (~3.9x faster)",
         "taskBreakdown": {
           "boilerplate": "20x faster (10% of work)",
@@ -193,33 +193,33 @@
       "singleDeveloper": {
         "traditional": {
           "fullTime": {
-            "months": 7.08,
-            "weeks": 30.7,
-            "days": 154,
-            "cost": 33210,
+            "months": 7.23,
+            "weeks": 31.3,
+            "days": 157,
+            "cost": 33932,
             "description": "Traditional full-time solo development"
           },
           "partTime": {
-            "months": 5.26,
-            "hoursPerWeek": 53.8,
-            "totalHours": 1225,
-            "cost": 33210,
+            "months": 5.3,
+            "hoursPerWeek": 54.6,
+            "totalHours": 1252,
+            "cost": 33932,
             "description": "Traditional part-time to match COCOMO schedule"
           }
         },
         "aiAssisted": {
           "fullTime": {
-            "months": 1.81,
-            "weeks": 7.8,
-            "days": 39,
-            "cost": 8469,
+            "months": 1.84,
+            "weeks": 8,
+            "days": 40,
+            "cost": 8653,
             "description": "AI-assisted full-time solo development"
           },
           "partTime": {
-            "months": 3.13,
-            "hoursPerWeek": 23.1,
-            "totalHours": 312,
-            "cost": 8469,
+            "months": 3.15,
+            "hoursPerWeek": 23.4,
+            "totalHours": 319,
+            "cost": 8653,
             "description": "AI-assisted part-time development"
           }
         }

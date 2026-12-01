@@ -1,6 +1,6 @@
 {
   "id": "jamesemerson112-github-io",
-  "scannedAt": "2026-11-16T09:18:32.464Z",
+  "scannedAt": "2026-12-01T20:09:53.865Z",
   "metadata": {
     "name": "jamesemerson112.github.io",
     "fullName": "jamesEmerson112/jamesemerson112.github.io",
@@ -21,14 +21,14 @@
   "sccRaw": [
     {
       "Name": "JSON",
-      "Bytes": 2302919,
+      "Bytes": 2368329,
       "CodeBytes": 0,
-      "Lines": 97427,
-      "Code": 97427,
+      "Lines": 100247,
+      "Code": 100247,
       "Comment": 0,
       "Blank": 0,
       "Complexity": 0,
-      "Count": 252,
+      "Count": 255,
       "WeightedComplexity": 0,
       "Files": [],
       "LineLength": null,
@@ -217,30 +217,30 @@
   ],
   "computed": {
     "summary": {
-      "totalLines": 113674,
-      "totalCode": 110995,
+      "totalLines": 116494,
+      "totalCode": 113815,
       "totalComments": 461,
       "totalBlanks": 2218,
-      "totalBytes": 2800358,
-      "totalFiles": 361,
+      "totalBytes": 2865768,
+      "totalFiles": 364,
       "totalLanguages": 13,
       "totalComplexity": 933,
       "primaryLanguage": "JSON",
-      "primaryLanguagePercent": 87.8
+      "primaryLanguagePercent": 88.1
     },
     "languages": [
       {
         "name": "JSON",
-        "lines": 97427,
-        "code": 97427,
+        "lines": 100247,
+        "code": 100247,
         "comments": 0,
         "blanks": 0,
-        "bytes": 2302919,
-        "files": 252,
+        "bytes": 2368329,
+        "files": 255,
         "complexity": 0,
-        "percentOfLines": 85.7,
-        "percentOfCode": 87.8,
-        "percentOfBytes": 82.2
+        "percentOfLines": 86.1,
+        "percentOfCode": 88.1,
+        "percentOfBytes": 82.6
       },
       {
         "name": "Svelte",
@@ -251,9 +251,9 @@
         "bytes": 178066,
         "files": 21,
         "complexity": 340,
-        "percentOfLines": 5.9,
-        "percentOfCode": 5.2,
-        "percentOfBytes": 6.4
+        "percentOfLines": 5.8,
+        "percentOfCode": 5.1,
+        "percentOfBytes": 6.2
       },
       {
         "name": "JavaScript",
@@ -264,9 +264,9 @@
         "bytes": 179794,
         "files": 43,
         "complexity": 267,
-        "percentOfLines": 4.8,
-        "percentOfCode": 4.1,
-        "percentOfBytes": 6.4
+        "percentOfLines": 4.7,
+        "percentOfCode": 4,
+        "percentOfBytes": 6.3
       },
       {
         "name": "TypeScript",
@@ -277,9 +277,9 @@
         "bytes": 64221,
         "files": 21,
         "complexity": 326,
-        "percentOfLines": 1.8,
-        "percentOfCode": 1.5,
-        "percentOfBytes": 2.3
+        "percentOfLines": 1.7,
+        "percentOfCode": 1.4,
+        "percentOfBytes": 2.2
       },
       {
         "name": "Markdown",
@@ -290,7 +290,7 @@
         "bytes": 41815,
         "files": 11,
         "complexity": 0,
-        "percentOfLines": 0.8,
+        "percentOfLines": 0.7,
         "percentOfCode": 0.6,
         "percentOfBytes": 1.5
       },
@@ -411,21 +411,21 @@
     ],
     "cocomo": {
       "traditional": {
-        "kloc": 110.995,
-        "effort": 337.12,
-        "time": 22.83,
-        "people": 14.77,
-        "cost": 1581244,
+        "kloc": 113.815,
+        "effort": 346.12,
+        "time": 23.06,
+        "people": 15.01,
+        "cost": 1623454,
         "avgWage": 56286,
         "model": "organic",
         "description": "Traditional COCOMO estimate"
       },
       "aiAssisted": {
         "effectiveMultiplier": 0.255,
-        "effort": 85.96,
-        "time": 13.58,
-        "people": 6.33,
-        "cost": 403217,
+        "effort": 88.26,
+        "time": 13.72,
+        "people": 6.43,
+        "cost": 413981,
         "description": "With AI assistance (~3.9x faster)",
         "taskBreakdown": {
           "boilerplate": "20x faster (10% of work)",
@@ -445,33 +445,33 @@
       "singleDeveloper": {
         "traditional": {
           "fullTime": {
-            "months": 337.12,
-            "weeks": 1459.7,
-            "days": 7315,
-            "cost": 1581244,
+            "months": 346.12,
+            "weeks": 1498.7,
+            "days": 7511,
+            "cost": 1623454,
             "description": "Traditional full-time solo development"
           },
           "partTime": {
-            "months": 22.83,
-            "hoursPerWeek": 590.7,
-            "totalHours": 58321,
-            "cost": 1581244,
+            "months": 23.06,
+            "hoursPerWeek": 600.4,
+            "totalHours": 59878,
+            "cost": 1623454,
             "description": "Traditional part-time to match COCOMO schedule"
           }
         },
         "aiAssisted": {
           "fullTime": {
-            "months": 85.96,
-            "weeks": 372.2,
-            "days": 1865,
-            "cost": 403217,
+            "months": 88.26,
+            "weeks": 382.2,
+            "days": 1915,
+            "cost": 413981,
             "description": "AI-assisted full-time solo development"
           },
           "partTime": {
-            "months": 13.58,
-            "hoursPerWeek": 253.2,
-            "totalHours": 14872,
-            "cost": 403217,
+            "months": 13.72,
+            "hoursPerWeek": 257.3,
+            "totalHours": 15269,
+            "cost": 413981,
             "description": "AI-assisted part-time development"
           }
         }

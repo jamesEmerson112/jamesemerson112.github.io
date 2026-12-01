@@ -1,6 +1,6 @@
 {
   "id": "wire-pod-rs",
-  "scannedAt": "2026-11-01T09:54:46.512Z",
+  "scannedAt": "2026-12-01T20:10:23.262Z",
   "metadata": {
     "name": "wire-pod-rs",
     "fullName": "jamesEmerson112/wire-pod-rs",
@@ -36,7 +36,7 @@
     },
     {
       "Name": "Markdown",
-      "Bytes": 601328,
+      "Bytes": 601416,
       "CodeBytes": 0,
       "Lines": 7687,
       "Code": 6082,
@@ -236,7 +236,7 @@
       "totalCode": 76268,
       "totalComments": 19093,
       "totalBlanks": 10111,
-      "totalBytes": 4490228,
+      "totalBytes": 4490316,
       "totalFiles": 346,
       "totalLanguages": 14,
       "totalComplexity": 5219,
@@ -263,7 +263,7 @@
         "code": 6082,
         "comments": 0,
         "blanks": 1605,
-        "bytes": 601328,
+        "bytes": 601416,
         "files": 34,
         "complexity": 0,
         "percentOfLines": 7.3,

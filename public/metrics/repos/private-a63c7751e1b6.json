@@ -1,6 +1,6 @@
 {
   "id": "private-a63c7751e1b6",
-  "scannedAt": "2026-11-01T09:54:57.658Z",
+  "scannedAt": "2026-12-01T20:10:29.006Z",
   "metadata": {
     "name": "Private Project 57",
     "fullName": null,
@@ -21,12 +21,12 @@
   "sccRaw": [
     {
       "Name": "Markdown",
-      "Bytes": 217821,
+      "Bytes": 220552,
       "CodeBytes": 0,
-      "Lines": 2899,
-      "Code": 2239,
+      "Lines": 2914,
+      "Code": 2250,
       "Comment": 0,
-      "Blank": 660,
+      "Blank": 664,
       "Complexity": 0,
       "Count": 29,
       "WeightedComplexity": 0,
@@ -67,11 +67,11 @@
   ],
   "computed": {
     "summary": {
-      "totalLines": 2996,
-      "totalCode": 2317,
+      "totalLines": 3011,
+      "totalCode": 2328,
       "totalComments": 7,
-      "totalBlanks": 672,
-      "totalBytes": 220196,
+      "totalBlanks": 676,
+      "totalBytes": 222927,
       "totalFiles": 32,
       "totalLanguages": 3,
       "totalComplexity": 7,
@@ -81,11 +81,11 @@
     "languages": [
       {
         "name": "Markdown",
-        "lines": 2899,
-        "code": 2239,
+        "lines": 2914,
+        "code": 2250,
         "comments": 0,
-        "blanks": 660,
-        "bytes": 217821,
+        "blanks": 664,
+        "bytes": 220552,
         "files": 29,
         "complexity": 0,
         "percentOfLines": 96.8,
@@ -115,7 +115,7 @@
         "files": 2,
         "complexity": 0,
         "percentOfLines": 1.2,
-        "percentOfCode": 1.6,
+        "percentOfCode": 1.5,
         "percentOfBytes": 0.4
       }
     ],
@@ -131,21 +131,21 @@
     ],
     "cocomo": {
       "traditional": {
-        "kloc": 2.317,
-        "effort": 5.8,
+        "kloc": 2.328,
+        "effort": 5.83,
         "time": 4.88,
         "people": 1.19,
-        "cost": 27202,
+        "cost": 27338,
         "avgWage": 56286,
         "model": "organic",
         "description": "Traditional COCOMO estimate"
       },
       "aiAssisted": {
         "effectiveMultiplier": 0.255,
-        "effort": 1.48,
-        "time": 2.9,
+        "effort": 1.49,
+        "time": 2.91,
         "people": 0.51,
-        "cost": 6937,
+        "cost": 6971,
         "description": "With AI assistance (~3.9x faster)",
         "taskBreakdown": {
           "boilerplate": "20x faster (10% of work)",
@@ -165,33 +165,33 @@
       "singleDeveloper": {
         "traditional": {
           "fullTime": {
-            "months": 5.8,
-            "weeks": 25.1,
+            "months": 5.83,
+            "weeks": 25.2,
             "days": 126,
-            "cost": 27202,
+            "cost": 27338,
             "description": "Traditional full-time solo development"
           },
           "partTime": {
             "months": 4.88,
-            "hoursPerWeek": 47.6,
-            "totalHours": 1003,
-            "cost": 27202,
+            "hoursPerWeek": 47.7,
+            "totalHours": 1008,
+            "cost": 27338,
             "description": "Traditional part-time to match COCOMO schedule"
           }
         },
         "aiAssisted": {
           "fullTime": {
-            "months": 1.48,
+            "months": 1.49,
             "weeks": 6.4,
             "days": 32,
-            "cost": 6937,
+            "cost": 6971,
             "description": "AI-assisted full-time solo development"
           },
           "partTime": {
-            "months": 2.9,
-            "hoursPerWeek": 20.4,
-            "totalHours": 256,
-            "cost": 6937,
+            "months": 2.91,
+            "hoursPerWeek": 20.5,
+            "totalHours": 257,
+            "cost": 6971,
             "description": "AI-assisted part-time development"
           }
         }
