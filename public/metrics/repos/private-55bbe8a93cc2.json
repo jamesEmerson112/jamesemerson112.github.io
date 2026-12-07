@@ -1,34 +1,34 @@
 {
-  "id": "james-neural-network-study",
-  "scannedAt": "2026-12-01T20:10:14.478Z",
+  "id": "private-55bbe8a93cc2",
+  "scannedAt": "2026-12-07T11:14:41.534Z",
   "metadata": {
-    "name": "James-neural-network-study",
-    "fullName": "jamesEmerson112/James-neural-network-study",
-    "description": "",
-    "url": "https://github.com/jamesEmerson112/James-neural-network-study",
+    "name": "Private Project 118",
+    "fullName": null,
+    "description": "Private repository",
+    "url": null,
     "homepage": null,
     "topics": [],
-    "lastUpdated": "2026-11-06T23:17:08Z",
-    "createdAt": "2026-03-10T05:32:59Z",
+    "lastUpdated": "2026-12-05T00:09:29Z",
+    "createdAt": null,
     "stars": 0,
     "language": "HTML",
-    "isPrivate": false,
+    "isPrivate": true,
     "isFork": false,
     "isArchived": false,
-    "isAnonymized": false,
-    "sourceRef": "public:jamesemerson112/james-neural-network-study"
+    "isAnonymized": true,
+    "sourceRef": "private:55bbe8a93cc2ce22"
   },
   "sccRaw": [
     {
       "Name": "Markdown",
-      "Bytes": 1556821,
+      "Bytes": 1654701,
       "CodeBytes": 0,
-      "Lines": 28276,
-      "Code": 19785,
+      "Lines": 29151,
+      "Code": 20387,
       "Comment": 0,
-      "Blank": 8491,
+      "Blank": 8764,
       "Complexity": 0,
-      "Count": 130,
+      "Count": 137,
       "WeightedComplexity": 0,
       "Files": [],
       "LineLength": null,
@@ -65,30 +65,15 @@
       "ULOC": 0
     },
     {
-      "Name": "Python",
-      "Bytes": 408055,
-      "CodeBytes": 0,
-      "Lines": 7784,
-      "Code": 5337,
-      "Comment": 1814,
-      "Blank": 633,
-      "Complexity": 872,
-      "Count": 9,
-      "WeightedComplexity": 0,
-      "Files": [],
-      "LineLength": null,
-      "ULOC": 0
-    },
-    {
       "Name": "JSON",
-      "Bytes": 2304947,
+      "Bytes": 2305241,
       "CodeBytes": 0,
-      "Lines": 97,
-      "Code": 97,
+      "Lines": 108,
+      "Code": 108,
       "Comment": 0,
       "Blank": 0,
       "Complexity": 0,
-      "Count": 6,
+      "Count": 7,
       "WeightedComplexity": 0,
       "Files": [],
       "LineLength": null,
@@ -104,6 +89,21 @@
       "Blank": 14,
       "Complexity": 3152,
       "Count": 6,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Python",
+      "Bytes": 326671,
+      "CodeBytes": 0,
+      "Lines": 6251,
+      "Code": 4000,
+      "Comment": 1764,
+      "Blank": 487,
+      "Complexity": 590,
+      "Count": 5,
       "WeightedComplexity": 0,
       "Files": [],
       "LineLength": null,
@@ -157,30 +157,30 @@
   ],
   "computed": {
     "summary": {
-      "totalLines": 53152,
-      "totalCode": 40157,
-      "totalComments": 2735,
-      "totalBlanks": 10260,
-      "totalBytes": 8991433,
-      "totalFiles": 182,
+      "totalLines": 52505,
+      "totalCode": 39433,
+      "totalComments": 2685,
+      "totalBlanks": 10387,
+      "totalBytes": 9008223,
+      "totalFiles": 186,
       "totalLanguages": 9,
-      "totalComplexity": 4269,
+      "totalComplexity": 3987,
       "primaryLanguage": "Markdown",
-      "primaryLanguagePercent": 49.3
+      "primaryLanguagePercent": 51.7
     },
     "languages": [
       {
         "name": "Markdown",
-        "lines": 28276,
-        "code": 19785,
+        "lines": 29151,
+        "code": 20387,
         "comments": 0,
-        "blanks": 8491,
-        "bytes": 1556821,
-        "files": 130,
+        "blanks": 8764,
+        "bytes": 1654701,
+        "files": 137,
         "complexity": 0,
-        "percentOfLines": 53.2,
-        "percentOfCode": 49.3,
-        "percentOfBytes": 17.3
+        "percentOfLines": 55.5,
+        "percentOfCode": 51.7,
+        "percentOfBytes": 18.4
       },
       {
         "name": "HTML",
@@ -191,22 +191,22 @@
         "bytes": 934172,
         "files": 13,
         "complexity": 0,
-        "percentOfLines": 25.7,
-        "percentOfCode": 31.4,
+        "percentOfLines": 26.1,
+        "percentOfCode": 32,
         "percentOfBytes": 10.4
       },
       {
         "name": "Python",
-        "lines": 7784,
-        "code": 5337,
-        "comments": 1814,
-        "blanks": 633,
-        "bytes": 408055,
-        "files": 9,
-        "complexity": 872,
-        "percentOfLines": 14.6,
-        "percentOfCode": 13.3,
-        "percentOfBytes": 4.5
+        "lines": 6251,
+        "code": 4000,
+        "comments": 1764,
+        "blanks": 487,
+        "bytes": 326671,
+        "files": 5,
+        "complexity": 590,
+        "percentOfLines": 11.9,
+        "percentOfCode": 10.1,
+        "percentOfBytes": 3.6
       },
       {
         "name": "TypeScript",
@@ -245,7 +245,7 @@
         "complexity": 3152,
         "percentOfLines": 2,
         "percentOfCode": 0.7,
-        "percentOfBytes": 40
+        "percentOfBytes": 39.9
       },
       {
         "name": "CSS",
@@ -262,15 +262,15 @@
       },
       {
         "name": "JSON",
-        "lines": 97,
-        "code": 97,
+        "lines": 108,
+        "code": 108,
         "comments": 0,
         "blanks": 0,
-        "bytes": 2304947,
-        "files": 6,
+        "bytes": 2305241,
+        "files": 7,
         "complexity": 0,
         "percentOfLines": 0.2,
-        "percentOfCode": 0.2,
+        "percentOfCode": 0.3,
         "percentOfBytes": 25.6
       },
       {
@@ -290,30 +290,30 @@
     "projectTags": [
       {
         "label": "Web",
-        "confidence": 0.75
+        "confidence": 0.8
       },
       {
         "label": "AI/ML",
-        "confidence": 0.25
+        "confidence": 0.2
       }
     ],
     "cocomo": {
       "traditional": {
-        "kloc": 40.157,
-        "effort": 115.92,
-        "time": 15.22,
-        "people": 7.62,
-        "cost": 543726,
+        "kloc": 39.433,
+        "effort": 113.73,
+        "time": 15.11,
+        "people": 7.53,
+        "cost": 533437,
         "avgWage": 56286,
         "model": "organic",
         "description": "Traditional COCOMO estimate"
       },
       "aiAssisted": {
         "effectiveMultiplier": 0.255,
-        "effort": 29.56,
-        "time": 9.05,
-        "people": 3.27,
-        "cost": 138650,
+        "effort": 29,
+        "time": 8.99,
+        "people": 3.23,
+        "cost": 136026,
         "description": "With AI assistance (~3.9x faster)",
         "taskBreakdown": {
           "boilerplate": "20x faster (10% of work)",
@@ -333,33 +333,33 @@
       "singleDeveloper": {
         "traditional": {
           "fullTime": {
-            "months": 115.92,
-            "weeks": 501.9,
-            "days": 2515,
-            "cost": 543726,
+            "months": 113.73,
+            "weeks": 492.4,
+            "days": 2468,
+            "cost": 533437,
             "description": "Traditional full-time solo development"
           },
           "partTime": {
-            "months": 15.22,
-            "hoursPerWeek": 304.7,
-            "totalHours": 20054,
-            "cost": 543726,
+            "months": 15.11,
+            "hoursPerWeek": 301.1,
+            "totalHours": 19675,
+            "cost": 533437,
             "description": "Traditional part-time to match COCOMO schedule"
           }
         },
         "aiAssisted": {
           "fullTime": {
-            "months": 29.56,
-            "weeks": 128,
-            "days": 641,
-            "cost": 138650,
+            "months": 29,
+            "weeks": 125.6,
+            "days": 629,
+            "cost": 136026,
             "description": "AI-assisted full-time solo development"
           },
           "partTime": {
-            "months": 9.05,
-            "hoursPerWeek": 130.6,
-            "totalHours": 5114,
-            "cost": 138650,
+            "months": 8.99,
+            "hoursPerWeek": 129.1,
+            "totalHours": 5017,
+            "cost": 136026,
             "description": "AI-assisted part-time development"
           }
         }

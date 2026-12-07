@@ -1,0 +1,229 @@
+{
+  "id": "private-5aba77845f81",
+  "scannedAt": "2026-12-07T11:14:42.107Z",
+  "metadata": {
+    "name": "Private Project 119",
+    "fullName": null,
+    "description": "Private repository",
+    "url": null,
+    "homepage": null,
+    "topics": [],
+    "lastUpdated": "2026-12-05T00:03:22Z",
+    "createdAt": null,
+    "stars": 0,
+    "language": "Python",
+    "isPrivate": true,
+    "isFork": false,
+    "isArchived": false,
+    "isAnonymized": true,
+    "sourceRef": "private:5aba77845f81ed17"
+  },
+  "sccRaw": [
+    {
+      "Name": "Python",
+      "Bytes": 98857,
+      "CodeBytes": 0,
+      "Lines": 2558,
+      "Code": 1463,
+      "Comment": 746,
+      "Blank": 349,
+      "Complexity": 430,
+      "Count": 19,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Markdown",
+      "Bytes": 33988,
+      "CodeBytes": 0,
+      "Lines": 452,
+      "Code": 314,
+      "Comment": 0,
+      "Blank": 138,
+      "Complexity": 0,
+      "Count": 5,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "HTML",
+      "Bytes": 34390,
+      "CodeBytes": 0,
+      "Lines": 476,
+      "Code": 452,
+      "Comment": 0,
+      "Blank": 24,
+      "Complexity": 0,
+      "Count": 2,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Plain Text",
+      "Bytes": 72,
+      "CodeBytes": 0,
+      "Lines": 6,
+      "Code": 6,
+      "Comment": 0,
+      "Blank": 0,
+      "Complexity": 0,
+      "Count": 1,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    }
+  ],
+  "computed": {
+    "summary": {
+      "totalLines": 3492,
+      "totalCode": 2235,
+      "totalComments": 746,
+      "totalBlanks": 511,
+      "totalBytes": 167307,
+      "totalFiles": 27,
+      "totalLanguages": 4,
+      "totalComplexity": 430,
+      "primaryLanguage": "Python",
+      "primaryLanguagePercent": 65.5
+    },
+    "languages": [
+      {
+        "name": "Python",
+        "lines": 2558,
+        "code": 1463,
+        "comments": 746,
+        "blanks": 349,
+        "bytes": 98857,
+        "files": 19,
+        "complexity": 430,
+        "percentOfLines": 73.3,
+        "percentOfCode": 65.5,
+        "percentOfBytes": 59.1
+      },
+      {
+        "name": "HTML",
+        "lines": 476,
+        "code": 452,
+        "comments": 0,
+        "blanks": 24,
+        "bytes": 34390,
+        "files": 2,
+        "complexity": 0,
+        "percentOfLines": 13.6,
+        "percentOfCode": 20.2,
+        "percentOfBytes": 20.6
+      },
+      {
+        "name": "Markdown",
+        "lines": 452,
+        "code": 314,
+        "comments": 0,
+        "blanks": 138,
+        "bytes": 33988,
+        "files": 5,
+        "complexity": 0,
+        "percentOfLines": 12.9,
+        "percentOfCode": 14,
+        "percentOfBytes": 20.3
+      },
+      {
+        "name": "Plain Text",
+        "lines": 6,
+        "code": 6,
+        "comments": 0,
+        "blanks": 0,
+        "bytes": 72,
+        "files": 1,
+        "complexity": 0,
+        "percentOfLines": 0.2,
+        "percentOfCode": 0.3,
+        "percentOfBytes": 0
+      }
+    ],
+    "projectTags": [
+      {
+        "label": "AI/ML",
+        "confidence": 0.6
+      },
+      {
+        "label": "Data",
+        "confidence": 0.4
+      }
+    ],
+    "cocomo": {
+      "traditional": {
+        "kloc": 2.235,
+        "effort": 5.58,
+        "time": 4.81,
+        "people": 1.16,
+        "cost": 26192,
+        "avgWage": 56286,
+        "model": "organic",
+        "description": "Traditional COCOMO estimate"
+      },
+      "aiAssisted": {
+        "effectiveMultiplier": 0.255,
+        "effort": 1.42,
+        "time": 2.86,
+        "people": 0.5,
+        "cost": 6679,
+        "description": "With AI assistance (~3.9x faster)",
+        "taskBreakdown": {
+          "boilerplate": "20x faster (10% of work)",
+          "implementation": "10x faster (40% of work)",
+          "testing": "3.3x faster (15% of work)",
+          "debugging": "2x faster (15% of work)",
+          "architecture": "1.4x faster (10% of work)",
+          "documentation": "5x faster (10% of work)"
+        }
+      },
+      "comparison": {
+        "effortReduction": "75%",
+        "timeReduction": "41%",
+        "costReduction": "74%",
+        "speedup": "3.9x"
+      },
+      "singleDeveloper": {
+        "traditional": {
+          "fullTime": {
+            "months": 5.58,
+            "weeks": 24.2,
+            "days": 121,
+            "cost": 26192,
+            "description": "Traditional full-time solo development"
+          },
+          "partTime": {
+            "months": 4.81,
+            "hoursPerWeek": 46.5,
+            "totalHours": 966,
+            "cost": 26192,
+            "description": "Traditional part-time to match COCOMO schedule"
+          }
+        },
+        "aiAssisted": {
+          "fullTime": {
+            "months": 1.42,
+            "weeks": 6.2,
+            "days": 31,
+            "cost": 6679,
+            "description": "AI-assisted full-time solo development"
+          },
+          "partTime": {
+            "months": 2.86,
+            "hoursPerWeek": 19.9,
+            "totalHours": 246,
+            "cost": 6679,
+            "description": "AI-assisted part-time development"
+          }
+        }
+      }
+    }
+  }
+}
