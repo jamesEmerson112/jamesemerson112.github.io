@@ -1,0 +1,397 @@
+{
+  "id": "private-c4981c93c6af",
+  "scannedAt": "2026-12-28T09:33:54.588Z",
+  "metadata": {
+    "name": "Private Project 124",
+    "fullName": null,
+    "description": "Private repository",
+    "url": null,
+    "homepage": null,
+    "topics": [],
+    "lastUpdated": "2026-12-25T08:21:49Z",
+    "createdAt": null,
+    "stars": 0,
+    "language": "HTML",
+    "isPrivate": true,
+    "isFork": false,
+    "isArchived": false,
+    "isAnonymized": true,
+    "sourceRef": "private:c4981c93c6af750d"
+  },
+  "sccRaw": [
+    {
+      "Name": "SQL",
+      "Bytes": 80795,
+      "CodeBytes": 0,
+      "Lines": 1876,
+      "Code": 1723,
+      "Comment": 152,
+      "Blank": 1,
+      "Complexity": 9,
+      "Count": 152,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "JSON",
+      "Bytes": 13513781,
+      "CodeBytes": 0,
+      "Lines": 273245,
+      "Code": 273245,
+      "Comment": 0,
+      "Blank": 0,
+      "Complexity": 0,
+      "Count": 134,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Plain Text",
+      "Bytes": 398712,
+      "CodeBytes": 0,
+      "Lines": 5572,
+      "Code": 3164,
+      "Comment": 0,
+      "Blank": 2408,
+      "Complexity": 0,
+      "Count": 81,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Python",
+      "Bytes": 646135,
+      "CodeBytes": 0,
+      "Lines": 13031,
+      "Code": 7969,
+      "Comment": 3782,
+      "Blank": 1280,
+      "Complexity": 1978,
+      "Count": 52,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Markdown",
+      "Bytes": 1625733,
+      "CodeBytes": 0,
+      "Lines": 8970,
+      "Code": 7037,
+      "Comment": 0,
+      "Blank": 1933,
+      "Complexity": 0,
+      "Count": 37,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "JavaScript",
+      "Bytes": 720377,
+      "CodeBytes": 0,
+      "Lines": 15729,
+      "Code": 10502,
+      "Comment": 4507,
+      "Blank": 720,
+      "Complexity": 1379,
+      "Count": 31,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "LaTeX",
+      "Bytes": 192707,
+      "CodeBytes": 0,
+      "Lines": 4208,
+      "Code": 3190,
+      "Comment": 675,
+      "Blank": 343,
+      "Complexity": 0,
+      "Count": 25,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "HTML",
+      "Bytes": 1290516,
+      "CodeBytes": 0,
+      "Lines": 6270,
+      "Code": 5940,
+      "Comment": 0,
+      "Blank": 330,
+      "Complexity": 0,
+      "Count": 18,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "CSV",
+      "Bytes": 1471434,
+      "CodeBytes": 0,
+      "Lines": 24845,
+      "Code": 24845,
+      "Comment": 0,
+      "Blank": 0,
+      "Complexity": 0,
+      "Count": 13,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    },
+    {
+      "Name": "Shell",
+      "Bytes": 2021,
+      "CodeBytes": 0,
+      "Lines": 41,
+      "Code": 33,
+      "Comment": 8,
+      "Blank": 0,
+      "Complexity": 11,
+      "Count": 1,
+      "WeightedComplexity": 0,
+      "Files": [],
+      "LineLength": null,
+      "ULOC": 0
+    }
+  ],
+  "computed": {
+    "summary": {
+      "totalLines": 353787,
+      "totalCode": 337648,
+      "totalComments": 9124,
+      "totalBlanks": 7015,
+      "totalBytes": 19942211,
+      "totalFiles": 544,
+      "totalLanguages": 10,
+      "totalComplexity": 3377,
+      "primaryLanguage": "JSON",
+      "primaryLanguagePercent": 80.9
+    },
+    "languages": [
+      {
+        "name": "JSON",
+        "lines": 273245,
+        "code": 273245,
+        "comments": 0,
+        "blanks": 0,
+        "bytes": 13513781,
+        "files": 134,
+        "complexity": 0,
+        "percentOfLines": 77.2,
+        "percentOfCode": 80.9,
+        "percentOfBytes": 67.8
+      },
+      {
+        "name": "CSV",
+        "lines": 24845,
+        "code": 24845,
+        "comments": 0,
+        "blanks": 0,
+        "bytes": 1471434,
+        "files": 13,
+        "complexity": 0,
+        "percentOfLines": 7,
+        "percentOfCode": 7.4,
+        "percentOfBytes": 7.4
+      },
+      {
+        "name": "JavaScript",
+        "lines": 15729,
+        "code": 10502,
+        "comments": 4507,
+        "blanks": 720,
+        "bytes": 720377,
+        "files": 31,
+        "complexity": 1379,
+        "percentOfLines": 4.4,
+        "percentOfCode": 3.1,
+        "percentOfBytes": 3.6
+      },
+      {
+        "name": "Python",
+        "lines": 13031,
+        "code": 7969,
+        "comments": 3782,
+        "blanks": 1280,
+        "bytes": 646135,
+        "files": 52,
+        "complexity": 1978,
+        "percentOfLines": 3.7,
+        "percentOfCode": 2.4,
+        "percentOfBytes": 3.2
+      },
+      {
+        "name": "Markdown",
+        "lines": 8970,
+        "code": 7037,
+        "comments": 0,
+        "blanks": 1933,
+        "bytes": 1625733,
+        "files": 37,
+        "complexity": 0,
+        "percentOfLines": 2.5,
+        "percentOfCode": 2.1,
+        "percentOfBytes": 8.2
+      },
+      {
+        "name": "HTML",
+        "lines": 6270,
+        "code": 5940,
+        "comments": 0,
+        "blanks": 330,
+        "bytes": 1290516,
+        "files": 18,
+        "complexity": 0,
+        "percentOfLines": 1.8,
+        "percentOfCode": 1.8,
+        "percentOfBytes": 6.5
+      },
+      {
+        "name": "LaTeX",
+        "lines": 4208,
+        "code": 3190,
+        "comments": 675,
+        "blanks": 343,
+        "bytes": 192707,
+        "files": 25,
+        "complexity": 0,
+        "percentOfLines": 1.2,
+        "percentOfCode": 0.9,
+        "percentOfBytes": 1
+      },
+      {
+        "name": "Plain Text",
+        "lines": 5572,
+        "code": 3164,
+        "comments": 0,
+        "blanks": 2408,
+        "bytes": 398712,
+        "files": 81,
+        "complexity": 0,
+        "percentOfLines": 1.6,
+        "percentOfCode": 0.9,
+        "percentOfBytes": 2
+      },
+      {
+        "name": "SQL",
+        "lines": 1876,
+        "code": 1723,
+        "comments": 152,
+        "blanks": 1,
+        "bytes": 80795,
+        "files": 152,
+        "complexity": 9,
+        "percentOfLines": 0.5,
+        "percentOfCode": 0.5,
+        "percentOfBytes": 0.4
+      },
+      {
+        "name": "Shell",
+        "lines": 41,
+        "code": 33,
+        "comments": 8,
+        "blanks": 0,
+        "bytes": 2021,
+        "files": 1,
+        "complexity": 11,
+        "percentOfLines": 0,
+        "percentOfCode": 0,
+        "percentOfBytes": 0
+      }
+    ],
+    "projectTags": [
+      {
+        "label": "Data",
+        "confidence": 0.63
+      },
+      {
+        "label": "Web",
+        "confidence": 0.37
+      }
+    ],
+    "cocomo": {
+      "traditional": {
+        "kloc": 337.648,
+        "effort": 1084.17,
+        "time": 35.59,
+        "people": 30.47,
+        "cost": 5085314,
+        "avgWage": 56286,
+        "model": "organic",
+        "description": "Traditional COCOMO estimate"
+      },
+      "aiAssisted": {
+        "effectiveMultiplier": 0.255,
+        "effort": 276.46,
+        "time": 21.17,
+        "people": 13.06,
+        "cost": 1296755,
+        "description": "With AI assistance (~3.9x faster)",
+        "taskBreakdown": {
+          "boilerplate": "20x faster (10% of work)",
+          "implementation": "10x faster (40% of work)",
+          "testing": "3.3x faster (15% of work)",
+          "debugging": "2x faster (15% of work)",
+          "architecture": "1.4x faster (10% of work)",
+          "documentation": "5x faster (10% of work)"
+        }
+      },
+      "comparison": {
+        "effortReduction": "74%",
+        "timeReduction": "41%",
+        "costReduction": "75%",
+        "speedup": "3.9x"
+      },
+      "singleDeveloper": {
+        "traditional": {
+          "fullTime": {
+            "months": 1084.17,
+            "weeks": 4694.5,
+            "days": 23527,
+            "cost": 5085314,
+            "description": "Traditional full-time solo development"
+          },
+          "partTime": {
+            "months": 35.59,
+            "hoursPerWeek": 1218.7,
+            "totalHours": 187562,
+            "cost": 5085314,
+            "description": "Traditional part-time to match COCOMO schedule"
+          }
+        },
+        "aiAssisted": {
+          "fullTime": {
+            "months": 276.46,
+            "weeks": 1197.1,
+            "days": 5999,
+            "cost": 1296755,
+            "description": "AI-assisted full-time solo development"
+          },
+          "partTime": {
+            "months": 21.17,
+            "hoursPerWeek": 522.3,
+            "totalHours": 47828,
+            "cost": 1296755,
+            "description": "AI-assisted part-time development"
+          }
+        }
+      }
+    }
+  }
+}

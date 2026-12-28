@@ -1,34 +1,125 @@
 {
   "version": "1.1.0",
-  "generatedAt": "2026-12-21T08:38:35.294Z",
+  "generatedAt": "2026-12-28T09:33:57.833Z",
   "lastFullScan": "2026-12-01T20:12:02.279Z",
-  "lastIncrementalScan": "2026-12-21T08:38:35.294Z",
-  "reposScannedThisRun": 1,
+  "lastIncrementalScan": "2026-12-28T09:33:57.833Z",
+  "reposScannedThisRun": 3,
   "reposReusedThisRun": 252,
   "totalPublicRepos": 131,
-  "totalPrivateRepos": 122,
-  "totalRepos": 253,
+  "totalPrivateRepos": 124,
+  "totalRepos": 255,
   "portfolioTotals": {
-    "totalLines": 8886062,
-    "totalCode": 7751422,
-    "totalComments": 530451,
-    "totalBlanks": 604189,
-    "totalFiles": 31066,
-    "totalBytes": 679258215,
-    "totalComplexity": 387571,
+    "totalLines": 9241196,
+    "totalCode": 8090200,
+    "totalComments": 539649,
+    "totalBlanks": 611347,
+    "totalFiles": 31620,
+    "totalBytes": 699269036,
+    "totalComplexity": 391065,
     "estimatedValue": {
-      "standardCost": 116491838,
-      "totalEffort": 24835.68,
-      "avgTime": 98.16,
+      "standardCost": 121589949,
+      "totalEffort": 25922.58,
+      "avgTime": 101.66,
       "avgPeople": 0
     },
     "soloDeveloper": {
-      "fullTimeMonths": 24835.68,
-      "fullTimeYears": 2070,
-      "fullTimeWeeks": 107538,
+      "fullTimeMonths": 25922.58,
+      "fullTimeYears": 2160,
+      "fullTimeWeeks": 112245,
       "description": "Total time if developed alone, full-time"
     },
     "languages": {
+      "Python": {
+        "repos": 103,
+        "totalLines": 646036,
+        "totalCode": 463592,
+        "percentOfTotal": 7,
+        "averagePerRepo": 6272
+      },
+      "License": {
+        "repos": 113,
+        "totalLines": 17720,
+        "totalCode": 14373,
+        "percentOfTotal": 0.2,
+        "averagePerRepo": 157
+      },
+      "Markdown": {
+        "repos": 239,
+        "totalLines": 459129,
+        "totalCode": 346883,
+        "percentOfTotal": 5,
+        "averagePerRepo": 1921
+      },
+      "Plain Text": {
+        "repos": 104,
+        "totalLines": 1271567,
+        "totalCode": 1208491,
+        "percentOfTotal": 13.8,
+        "averagePerRepo": 12227
+      },
+      "JSON": {
+        "repos": 141,
+        "totalLines": 2028770,
+        "totalCode": 2028641,
+        "percentOfTotal": 22,
+        "averagePerRepo": 14388
+      },
+      "CSV": {
+        "repos": 20,
+        "totalLines": 191464,
+        "totalCode": 186958,
+        "percentOfTotal": 2.1,
+        "averagePerRepo": 9573
+      },
+      "JavaScript": {
+        "repos": 116,
+        "totalLines": 1147233,
+        "totalCode": 1014674,
+        "percentOfTotal": 12.4,
+        "averagePerRepo": 9890
+      },
+      "HTML": {
+        "repos": 114,
+        "totalLines": 191006,
+        "totalCode": 170580,
+        "percentOfTotal": 2.1,
+        "averagePerRepo": 1675
+      },
+      "LaTeX": {
+        "repos": 3,
+        "totalLines": 6536,
+        "totalCode": 4920,
+        "percentOfTotal": 0.1,
+        "averagePerRepo": 2179
+      },
+      "SQL": {
+        "repos": 12,
+        "totalLines": 6845,
+        "totalCode": 4835,
+        "percentOfTotal": 0.1,
+        "averagePerRepo": 570
+      },
+      "Shell": {
+        "repos": 34,
+        "totalLines": 131007,
+        "totalCode": 95956,
+        "percentOfTotal": 1.4,
+        "averagePerRepo": 3853
+      },
+      "SVG": {
+        "repos": 52,
+        "totalLines": 4866,
+        "totalCode": 4786,
+        "percentOfTotal": 0.1,
+        "averagePerRepo": 94
+      },
+      "YAML": {
+        "repos": 47,
+        "totalLines": 10860,
+        "totalCode": 9680,
+        "percentOfTotal": 0.1,
+        "averagePerRepo": 231
+      },
       "Jupyter": {
         "repos": 10,
         "totalLines": 52995,
@@ -36,25 +127,11 @@
         "percentOfTotal": 0.6,
         "averagePerRepo": 5300
       },
-      "JSON": {
-        "repos": 140,
-        "totalLines": 1755525,
-        "totalCode": 1755396,
-        "percentOfTotal": 19.8,
-        "averagePerRepo": 12539
-      },
-      "Markdown": {
-        "repos": 237,
-        "totalLines": 450091,
-        "totalCode": 339802,
-        "percentOfTotal": 5.1,
-        "averagePerRepo": 1899
-      },
       "TypeScript": {
         "repos": 52,
         "totalLines": 264523,
         "totalCode": 215222,
-        "percentOfTotal": 3,
+        "percentOfTotal": 2.9,
         "averagePerRepo": 5087
       },
       "CSS": {
@@ -63,27 +140,6 @@
         "totalCode": 43601,
         "percentOfTotal": 0.6,
         "averagePerRepo": 476
-      },
-      "Python": {
-        "repos": 101,
-        "totalLines": 631919,
-        "totalCode": 454698,
-        "percentOfTotal": 7.1,
-        "averagePerRepo": 6257
-      },
-      "JavaScript": {
-        "repos": 115,
-        "totalLines": 1131504,
-        "totalCode": 1004172,
-        "percentOfTotal": 12.7,
-        "averagePerRepo": 9839
-      },
-      "HTML": {
-        "repos": 113,
-        "totalLines": 184736,
-        "totalCode": 164640,
-        "percentOfTotal": 2.1,
-        "averagePerRepo": 1635
       },
       "Batch": {
         "repos": 9,
@@ -99,25 +155,11 @@
         "percentOfTotal": 0.7,
         "averagePerRepo": 2615
       },
-      "Plain Text": {
-        "repos": 102,
-        "totalLines": 1265991,
-        "totalCode": 1205323,
-        "percentOfTotal": 14.2,
-        "averagePerRepo": 12412
-      },
-      "SVG": {
-        "repos": 52,
-        "totalLines": 4878,
-        "totalCode": 4798,
-        "percentOfTotal": 0.1,
-        "averagePerRepo": 94
-      },
       "C": {
         "repos": 15,
         "totalLines": 521247,
         "totalCode": 345974,
-        "percentOfTotal": 5.9,
+        "percentOfTotal": 5.6,
         "averagePerRepo": 34750
       },
       "MSBuild": {
@@ -127,18 +169,11 @@
         "percentOfTotal": 1.3,
         "averagePerRepo": 116187
       },
-      "Shell": {
-        "repos": 33,
-        "totalLines": 130966,
-        "totalCode": 95923,
-        "percentOfTotal": 1.5,
-        "averagePerRepo": 3969
-      },
       "C Header": {
         "repos": 11,
         "totalLines": 633343,
         "totalCode": 492716,
-        "percentOfTotal": 7.1,
+        "percentOfTotal": 6.9,
         "averagePerRepo": 57577
       },
       "Java": {
@@ -148,18 +183,11 @@
         "percentOfTotal": 0.7,
         "averagePerRepo": 33206
       },
-      "CSV": {
-        "repos": 19,
-        "totalLines": 166619,
-        "totalCode": 162113,
-        "percentOfTotal": 1.9,
-        "averagePerRepo": 8769
-      },
       "C++ Header": {
         "repos": 10,
         "totalLines": 68036,
         "totalCode": 48499,
-        "percentOfTotal": 0.8,
+        "percentOfTotal": 0.7,
         "averagePerRepo": 6804
       },
       "XML": {
@@ -173,7 +201,7 @@
         "repos": 17,
         "totalLines": 59607,
         "totalCode": 41595,
-        "percentOfTotal": 0.7,
+        "percentOfTotal": 0.6,
         "averagePerRepo": 3506
       },
       "m4": {
@@ -253,20 +281,6 @@
         "percentOfTotal": 0,
         "averagePerRepo": 152
       },
-      "License": {
-        "repos": 112,
-        "totalLines": 17519,
-        "totalCode": 14204,
-        "percentOfTotal": 0.2,
-        "averagePerRepo": 156
-      },
-      "YAML": {
-        "repos": 47,
-        "totalLines": 10860,
-        "totalCode": 9680,
-        "percentOfTotal": 0.1,
-        "averagePerRepo": 231
-      },
       "nuspec": {
         "repos": 1,
         "totalLines": 21,
@@ -292,7 +306,7 @@
         "repos": 7,
         "totalLines": 749312,
         "totalCode": 749311,
-        "percentOfTotal": 8.4,
+        "percentOfTotal": 8.1,
         "averagePerRepo": 107045
       },
       "Patch": {
@@ -313,15 +327,8 @@
         "repos": 18,
         "totalLines": 218606,
         "totalCode": 161529,
-        "percentOfTotal": 2.5,
+        "percentOfTotal": 2.4,
         "averagePerRepo": 12145
-      },
-      "SQL": {
-        "repos": 11,
-        "totalLines": 4969,
-        "totalCode": 3112,
-        "percentOfTotal": 0.1,
-        "averagePerRepo": 452
       },
       "Svelte": {
         "repos": 7,
@@ -427,13 +434,6 @@
         "totalCode": 36,
         "percentOfTotal": 0,
         "averagePerRepo": 40
-      },
-      "LaTeX": {
-        "repos": 2,
-        "totalLines": 2328,
-        "totalCode": 1730,
-        "percentOfTotal": 0,
-        "averagePerRepo": 1164
       },
       "R": {
         "repos": 1,
@@ -606,6 +606,325 @@
     }
   },
   "repos": [
+    {
+      "id": "private-689432545522",
+      "sourceRef": "private:6894325455228c32",
+      "name": "Private Project 123",
+      "url": null,
+      "description": "Private repository",
+      "lastUpdated": "2026-12-28T06:26:50Z",
+      "primaryLanguage": "Python",
+      "isPrivate": true,
+      "isAnonymized": true,
+      "projectTags": [
+        {
+          "label": "AI/ML",
+          "confidence": 0.6
+        },
+        {
+          "label": "Data",
+          "confidence": 0.4
+        }
+      ],
+      "languages": [
+        {
+          "name": "Python",
+          "lines": 1086,
+          "code": 925,
+          "comments": 74,
+          "blanks": 87,
+          "bytes": 53446,
+          "files": 7,
+          "complexity": 117,
+          "percentOfLines": 79.9,
+          "percentOfCode": 81,
+          "percentOfBytes": 77.1
+        },
+        {
+          "name": "License",
+          "lines": 201,
+          "code": 169,
+          "comments": 0,
+          "blanks": 32,
+          "bytes": 11357,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 14.8,
+          "percentOfCode": 14.8,
+          "percentOfBytes": 16.4
+        },
+        {
+          "name": "Markdown",
+          "lines": 68,
+          "code": 44,
+          "comments": 0,
+          "blanks": 24,
+          "bytes": 4448,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 5,
+          "percentOfCode": 3.9,
+          "percentOfBytes": 6.4
+        },
+        {
+          "name": "Plain Text",
+          "lines": 4,
+          "code": 4,
+          "comments": 0,
+          "blanks": 0,
+          "bytes": 73,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 0.3,
+          "percentOfCode": 0.4,
+          "percentOfBytes": 0.1
+        }
+      ],
+      "summary": {
+        "lines": 1359,
+        "code": 1142,
+        "files": 10,
+        "complexity": 117,
+        "traditionalCost": 12941,
+        "aiCost": 3300,
+        "traditionalMonths": 2.76,
+        "aiMonths": 0.7
+      },
+      "detailsFile": "repos/private-689432545522.json"
+    },
+    {
+      "id": "private-c4981c93c6af",
+      "sourceRef": "private:c4981c93c6af750d",
+      "name": "Private Project 124",
+      "url": null,
+      "description": "Private repository",
+      "lastUpdated": "2026-12-25T08:21:49Z",
+      "primaryLanguage": "JSON",
+      "isPrivate": true,
+      "isAnonymized": true,
+      "projectTags": [
+        {
+          "label": "Data",
+          "confidence": 0.63
+        },
+        {
+          "label": "Web",
+          "confidence": 0.37
+        }
+      ],
+      "languages": [
+        {
+          "name": "JSON",
+          "lines": 273245,
+          "code": 273245,
+          "comments": 0,
+          "blanks": 0,
+          "bytes": 13513781,
+          "files": 134,
+          "complexity": 0,
+          "percentOfLines": 77.2,
+          "percentOfCode": 80.9,
+          "percentOfBytes": 67.8
+        },
+        {
+          "name": "CSV",
+          "lines": 24845,
+          "code": 24845,
+          "comments": 0,
+          "blanks": 0,
+          "bytes": 1471434,
+          "files": 13,
+          "complexity": 0,
+          "percentOfLines": 7,
+          "percentOfCode": 7.4,
+          "percentOfBytes": 7.4
+        },
+        {
+          "name": "JavaScript",
+          "lines": 15729,
+          "code": 10502,
+          "comments": 4507,
+          "blanks": 720,
+          "bytes": 720377,
+          "files": 31,
+          "complexity": 1379,
+          "percentOfLines": 4.4,
+          "percentOfCode": 3.1,
+          "percentOfBytes": 3.6
+        },
+        {
+          "name": "Python",
+          "lines": 13031,
+          "code": 7969,
+          "comments": 3782,
+          "blanks": 1280,
+          "bytes": 646135,
+          "files": 52,
+          "complexity": 1978,
+          "percentOfLines": 3.7,
+          "percentOfCode": 2.4,
+          "percentOfBytes": 3.2
+        },
+        {
+          "name": "Markdown",
+          "lines": 8970,
+          "code": 7037,
+          "comments": 0,
+          "blanks": 1933,
+          "bytes": 1625733,
+          "files": 37,
+          "complexity": 0,
+          "percentOfLines": 2.5,
+          "percentOfCode": 2.1,
+          "percentOfBytes": 8.2
+        },
+        {
+          "name": "HTML",
+          "lines": 6270,
+          "code": 5940,
+          "comments": 0,
+          "blanks": 330,
+          "bytes": 1290516,
+          "files": 18,
+          "complexity": 0,
+          "percentOfLines": 1.8,
+          "percentOfCode": 1.8,
+          "percentOfBytes": 6.5
+        },
+        {
+          "name": "LaTeX",
+          "lines": 4208,
+          "code": 3190,
+          "comments": 675,
+          "blanks": 343,
+          "bytes": 192707,
+          "files": 25,
+          "complexity": 0,
+          "percentOfLines": 1.2,
+          "percentOfCode": 0.9,
+          "percentOfBytes": 1
+        },
+        {
+          "name": "Plain Text",
+          "lines": 5572,
+          "code": 3164,
+          "comments": 0,
+          "blanks": 2408,
+          "bytes": 398712,
+          "files": 81,
+          "complexity": 0,
+          "percentOfLines": 1.6,
+          "percentOfCode": 0.9,
+          "percentOfBytes": 2
+        },
+        {
+          "name": "SQL",
+          "lines": 1876,
+          "code": 1723,
+          "comments": 152,
+          "blanks": 1,
+          "bytes": 80795,
+          "files": 152,
+          "complexity": 9,
+          "percentOfLines": 0.5,
+          "percentOfCode": 0.5,
+          "percentOfBytes": 0.4
+        },
+        {
+          "name": "Shell",
+          "lines": 41,
+          "code": 33,
+          "comments": 8,
+          "blanks": 0,
+          "bytes": 2021,
+          "files": 1,
+          "complexity": 11,
+          "percentOfLines": 0,
+          "percentOfCode": 0,
+          "percentOfBytes": 0
+        }
+      ],
+      "summary": {
+        "lines": 353787,
+        "code": 337648,
+        "files": 544,
+        "complexity": 3377,
+        "traditionalCost": 5085314,
+        "aiCost": 1296755,
+        "traditionalMonths": 1084.17,
+        "aiMonths": 276.46
+      },
+      "detailsFile": "repos/private-c4981c93c6af.json"
+    },
+    {
+      "id": "jamesemerson112",
+      "sourceRef": "public:jamesemerson112/jamesemerson112",
+      "name": "jamesEmerson112",
+      "url": "https://github.com/jamesEmerson112/jamesEmerson112",
+      "description": "my Readme",
+      "lastUpdated": "2026-12-23T05:53:18Z",
+      "primaryLanguage": "SVG",
+      "isPrivate": false,
+      "isAnonymized": false,
+      "projectTags": [
+        {
+          "label": "DevOps",
+          "confidence": 1
+        }
+      ],
+      "languages": [
+        {
+          "name": "SVG",
+          "lines": 1319,
+          "code": 1319,
+          "comments": 0,
+          "blanks": 0,
+          "bytes": 152656,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 89.9,
+          "percentOfCode": 92.6,
+          "percentOfBytes": 91
+        },
+        {
+          "name": "Markdown",
+          "lines": 111,
+          "code": 74,
+          "comments": 0,
+          "blanks": 37,
+          "bytes": 13455,
+          "files": 2,
+          "complexity": 0,
+          "percentOfLines": 7.6,
+          "percentOfCode": 5.2,
+          "percentOfBytes": 8
+        },
+        {
+          "name": "YAML",
+          "lines": 37,
+          "code": 31,
+          "comments": 6,
+          "blanks": 0,
+          "bytes": 1621,
+          "files": 1,
+          "complexity": 0,
+          "percentOfLines": 2.5,
+          "percentOfCode": 2.2,
+          "percentOfBytes": 1
+        }
+      ],
+      "summary": {
+        "lines": 1467,
+        "code": 1424,
+        "files": 4,
+        "complexity": 0,
+        "traditionalCost": 16316,
+        "aiCost": 4161,
+        "traditionalMonths": 3.48,
+        "aiMonths": 0.89
+      },
+      "detailsFile": "repos/jamesemerson112.json"
+    },
     {
       "id": "private-48fc2c32252f",
       "sourceRef": "private:48fc2c32252f44e6",
@@ -1986,75 +2305,6 @@
         "aiMonths": 663.32
       },
       "detailsFile": "repos/riz.json"
-    },
-    {
-      "id": "jamesemerson112",
-      "sourceRef": "public:jamesemerson112/jamesemerson112",
-      "name": "jamesEmerson112",
-      "url": "https://github.com/jamesEmerson112/jamesEmerson112",
-      "description": "my Readme",
-      "lastUpdated": "2026-11-11T19:12:41Z",
-      "primaryLanguage": "SVG",
-      "isPrivate": false,
-      "isAnonymized": false,
-      "projectTags": [
-        {
-          "label": "DevOps",
-          "confidence": 1
-        }
-      ],
-      "languages": [
-        {
-          "name": "SVG",
-          "lines": 1331,
-          "code": 1331,
-          "comments": 0,
-          "blanks": 0,
-          "bytes": 153370,
-          "files": 1,
-          "complexity": 0,
-          "percentOfLines": 90,
-          "percentOfCode": 92.7,
-          "percentOfBytes": 91
-        },
-        {
-          "name": "Markdown",
-          "lines": 111,
-          "code": 74,
-          "comments": 0,
-          "blanks": 37,
-          "bytes": 13455,
-          "files": 2,
-          "complexity": 0,
-          "percentOfLines": 7.5,
-          "percentOfCode": 5.2,
-          "percentOfBytes": 8
-        },
-        {
-          "name": "YAML",
-          "lines": 37,
-          "code": 31,
-          "comments": 6,
-          "blanks": 0,
-          "bytes": 1621,
-          "files": 1,
-          "complexity": 0,
-          "percentOfLines": 2.5,
-          "percentOfCode": 2.2,
-          "percentOfBytes": 1
-        }
-      ],
-      "summary": {
-        "lines": 1479,
-        "code": 1436,
-        "files": 4,
-        "complexity": 0,
-        "traditionalCost": 16460,
-        "aiCost": 4197,
-        "traditionalMonths": 3.51,
-        "aiMonths": 0.89
-      },
-      "detailsFile": "repos/jamesemerson112.json"
     },
     {
       "id": "private-e8bd5c7fd7c5",
