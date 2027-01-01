@@ -1,6 +1,6 @@
 {
   "id": "jamesemerson112",
-  "scannedAt": "2026-12-28T09:33:54.951Z",
+  "scannedAt": "2027-01-01T10:29:45.268Z",
   "metadata": {
     "name": "jamesEmerson112",
     "fullName": "jamesEmerson112/jamesEmerson112",
@@ -36,10 +36,10 @@
     },
     {
       "Name": "SVG",
-      "Bytes": 152656,
+      "Bytes": 154778,
       "CodeBytes": 0,
-      "Lines": 1319,
-      "Code": 1319,
+      "Lines": 1341,
+      "Code": 1341,
       "Comment": 0,
       "Blank": 0,
       "Complexity": 0,
@@ -67,30 +67,30 @@
   ],
   "computed": {
     "summary": {
-      "totalLines": 1467,
-      "totalCode": 1424,
+      "totalLines": 1489,
+      "totalCode": 1446,
       "totalComments": 6,
       "totalBlanks": 37,
-      "totalBytes": 167732,
+      "totalBytes": 169854,
       "totalFiles": 4,
       "totalLanguages": 3,
       "totalComplexity": 0,
       "primaryLanguage": "SVG",
-      "primaryLanguagePercent": 92.6
+      "primaryLanguagePercent": 92.7
     },
     "languages": [
       {
         "name": "SVG",
-        "lines": 1319,
-        "code": 1319,
+        "lines": 1341,
+        "code": 1341,
         "comments": 0,
         "blanks": 0,
-        "bytes": 152656,
+        "bytes": 154778,
         "files": 1,
         "complexity": 0,
-        "percentOfLines": 89.9,
-        "percentOfCode": 92.6,
-        "percentOfBytes": 91
+        "percentOfLines": 90.1,
+        "percentOfCode": 92.7,
+        "percentOfBytes": 91.1
       },
       {
         "name": "Markdown",
@@ -101,9 +101,9 @@
         "bytes": 13455,
         "files": 2,
         "complexity": 0,
-        "percentOfLines": 7.6,
-        "percentOfCode": 5.2,
-        "percentOfBytes": 8
+        "percentOfLines": 7.5,
+        "percentOfCode": 5.1,
+        "percentOfBytes": 7.9
       },
       {
         "name": "YAML",
@@ -115,7 +115,7 @@
         "files": 1,
         "complexity": 0,
         "percentOfLines": 2.5,
-        "percentOfCode": 2.2,
+        "percentOfCode": 2.1,
         "percentOfBytes": 1
       }
     ],
@@ -127,21 +127,21 @@
     ],
     "cocomo": {
       "traditional": {
-        "kloc": 1.424,
-        "effort": 3.48,
-        "time": 4.01,
-        "people": 0.87,
-        "cost": 16316,
+        "kloc": 1.446,
+        "effort": 3.53,
+        "time": 4.04,
+        "people": 0.88,
+        "cost": 16581,
         "avgWage": 56286,
         "model": "organic",
         "description": "Traditional COCOMO estimate"
       },
       "aiAssisted": {
         "effectiveMultiplier": 0.255,
-        "effort": 0.89,
-        "time": 2.39,
-        "people": 0.37,
-        "cost": 4161,
+        "effort": 0.9,
+        "time": 2.4,
+        "people": 0.38,
+        "cost": 4228,
         "description": "With AI assistance (~3.9x faster)",
         "taskBreakdown": {
           "boilerplate": "20x faster (10% of work)",
@@ -161,33 +161,33 @@
       "singleDeveloper": {
         "traditional": {
           "fullTime": {
-            "months": 3.48,
-            "weeks": 15.1,
-            "days": 75,
-            "cost": 16316,
+            "months": 3.53,
+            "weeks": 15.3,
+            "days": 77,
+            "cost": 16581,
             "description": "Traditional full-time solo development"
           },
           "partTime": {
-            "months": 4.01,
-            "hoursPerWeek": 34.7,
-            "totalHours": 602,
-            "cost": 16316,
+            "months": 4.04,
+            "hoursPerWeek": 35,
+            "totalHours": 612,
+            "cost": 16581,
             "description": "Traditional part-time to match COCOMO schedule"
           }
         },
         "aiAssisted": {
           "fullTime": {
-            "months": 0.89,
-            "weeks": 3.8,
-            "days": 19,
-            "cost": 4161,
+            "months": 0.9,
+            "weeks": 3.9,
+            "days": 20,
+            "cost": 4228,
             "description": "AI-assisted full-time solo development"
           },
           "partTime": {
-            "months": 2.39,
-            "hoursPerWeek": 14.9,
-            "totalHours": 153,
-            "cost": 4161,
+            "months": 2.4,
+            "hoursPerWeek": 15,
+            "totalHours": 156,
+            "cost": 4228,
             "description": "AI-assisted part-time development"
           }
         }

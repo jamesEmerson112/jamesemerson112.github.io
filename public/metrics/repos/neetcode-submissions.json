@@ -1,6 +1,6 @@
 {
   "id": "neetcode-submissions",
-  "scannedAt": "2026-12-01T20:10:14.744Z",
+  "scannedAt": "2027-01-01T10:30:23.920Z",
   "metadata": {
     "name": "neetcode-submissions",
     "fullName": "jamesEmerson112/neetcode-submissions",
@@ -21,14 +21,14 @@
   "sccRaw": [
     {
       "Name": "Python",
-      "Bytes": 59462,
+      "Bytes": 59915,
       "CodeBytes": 0,
-      "Lines": 2144,
-      "Code": 1475,
+      "Lines": 2159,
+      "Code": 1489,
       "Comment": 202,
-      "Blank": 467,
-      "Complexity": 411,
-      "Count": 69,
+      "Blank": 468,
+      "Complexity": 420,
+      "Count": 70,
       "WeightedComplexity": 0,
       "Files": [],
       "LineLength": null,
@@ -82,30 +82,30 @@
   ],
   "computed": {
     "summary": {
-      "totalLines": 2751,
-      "totalCode": 1913,
+      "totalLines": 2766,
+      "totalCode": 1927,
       "totalComments": 285,
-      "totalBlanks": 553,
-      "totalBytes": 80001,
-      "totalFiles": 84,
+      "totalBlanks": 554,
+      "totalBytes": 80454,
+      "totalFiles": 85,
       "totalLanguages": 4,
-      "totalComplexity": 461,
+      "totalComplexity": 470,
       "primaryLanguage": "Python",
-      "primaryLanguagePercent": 77.1
+      "primaryLanguagePercent": 77.3
     },
     "languages": [
       {
         "name": "Python",
-        "lines": 2144,
-        "code": 1475,
+        "lines": 2159,
+        "code": 1489,
         "comments": 202,
-        "blanks": 467,
-        "bytes": 59462,
-        "files": 69,
-        "complexity": 411,
-        "percentOfLines": 77.9,
-        "percentOfCode": 77.1,
-        "percentOfBytes": 74.3
+        "blanks": 468,
+        "bytes": 59915,
+        "files": 70,
+        "complexity": 420,
+        "percentOfLines": 78.1,
+        "percentOfCode": 77.3,
+        "percentOfBytes": 74.5
       },
       {
         "name": "Rust",
@@ -116,9 +116,9 @@
         "bytes": 13407,
         "files": 12,
         "complexity": 50,
-        "percentOfLines": 16,
-        "percentOfCode": 16.5,
-        "percentOfBytes": 16.8
+        "percentOfLines": 15.9,
+        "percentOfCode": 16.3,
+        "percentOfBytes": 16.7
       },
       {
         "name": "Markdown",
@@ -129,8 +129,8 @@
         "bytes": 7053,
         "files": 2,
         "complexity": 0,
-        "percentOfLines": 5.9,
-        "percentOfCode": 6.2,
+        "percentOfLines": 5.8,
+        "percentOfCode": 6.1,
         "percentOfBytes": 8.8
       },
       {
@@ -159,21 +159,21 @@
     ],
     "cocomo": {
       "traditional": {
-        "kloc": 1.913,
-        "effort": 4.74,
-        "time": 4.52,
+        "kloc": 1.927,
+        "effort": 4.78,
+        "time": 4.53,
         "people": 1.05,
-        "cost": 22245,
+        "cost": 22416,
         "avgWage": 56286,
         "model": "organic",
         "description": "Traditional COCOMO estimate"
       },
       "aiAssisted": {
         "effectiveMultiplier": 0.255,
-        "effort": 1.21,
-        "time": 2.69,
+        "effort": 1.22,
+        "time": 2.7,
         "people": 0.45,
-        "cost": 5672,
+        "cost": 5716,
         "description": "With AI assistance (~3.9x faster)",
         "taskBreakdown": {
           "boilerplate": "20x faster (10% of work)",
@@ -193,33 +193,33 @@
       "singleDeveloper": {
         "traditional": {
           "fullTime": {
-            "months": 4.74,
-            "weeks": 20.5,
-            "days": 103,
-            "cost": 22245,
+            "months": 4.78,
+            "weeks": 20.7,
+            "days": 104,
+            "cost": 22416,
             "description": "Traditional full-time solo development"
           },
           "partTime": {
-            "months": 4.52,
-            "hoursPerWeek": 42,
-            "totalHours": 820,
-            "cost": 22245,
+            "months": 4.53,
+            "hoursPerWeek": 42.2,
+            "totalHours": 827,
+            "cost": 22416,
             "description": "Traditional part-time to match COCOMO schedule"
           }
         },
         "aiAssisted": {
           "fullTime": {
-            "months": 1.21,
-            "weeks": 5.2,
+            "months": 1.22,
+            "weeks": 5.3,
             "days": 26,
-            "cost": 5672,
+            "cost": 5716,
             "description": "AI-assisted full-time solo development"
           },
           "partTime": {
-            "months": 2.69,
-            "hoursPerWeek": 18,
-            "totalHours": 209,
-            "cost": 5672,
+            "months": 2.7,
+            "hoursPerWeek": 18.1,
+            "totalHours": 211,
+            "cost": 5716,
             "description": "AI-assisted part-time development"
           }
         }
